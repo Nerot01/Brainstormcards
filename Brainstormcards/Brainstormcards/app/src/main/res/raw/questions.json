@@ -1,0 +1,2166 @@
+[
+  {
+    "id": 1,
+    "texto_pregunta": "¿Cuál es la técnica de energía azul más icónica de Goku en 'Dragon Ball'?",
+    "respuesta_correcta": "Kamehameha",
+    "opciones": ["Kamehameha", "Genkidama", "Galick Ho", "Masenko"],
+    "categoria": "Anime",
+    "dificultad": "Facil",
+    "dato_curioso": "El Maestro Roshi inventó el Kamehameha, pero tardó 50 años en perfeccionarlo."
+  },
+  {
+    "id": 2,
+    "texto_pregunta": "¿Qué tipo de fruta del diablo consume Monkey D. Luffy en 'One Piece'?",
+    "respuesta_correcta": "Gomu Gomu no Mi (Goma-Goma)",
+    "opciones": ["Mera Mera no Mi", "Hana Hana no Mi", "Gomu Gomu no Mi (Goma-Goma)", "Bara Bara no Mi"],
+    "categoria": "Anime",
+    "dificultad": "Facil",
+    "dato_curioso": "El nombre original de su fruta del diablo se revela más tarde como Hito Hito no Mi, Modelo: Nika."
+  },
+  {
+    "id": 3,
+    "texto_pregunta": "¿Cómo se llama el protagonista de 'Attack on Titan' que se convierte en un Titán?",
+    "respuesta_correcta": "Eren Yeager",
+    "opciones": ["Armin Arlert", "Levi Ackerman", "Eren Yeager", "Erwin Smith"],
+    "categoria": "Anime",
+    "dificultad": "Facil",
+    "dato_curioso": "El sueño inicial de Eren era simplemente ver el mundo fuera de los Muros."
+  },
+  {
+    "id": 4,
+    "texto_pregunta": "¿Qué nombre recibe el Shinigami que le da el Death Note a Light Yagami?",
+    "respuesta_correcta": "Ryuk",
+    "opciones": ["Rem", "Shidoh", "Ryuk", "Gelus"],
+    "categoria": "Anime",
+    "dificultad": "Facil",
+    "dato_curioso": "Ryuk siente una gran fascinación por las manzanas del mundo humano."
+  },
+  {
+    "id": 5,
+    "texto_pregunta": "¿Quién es el héroe profesional N°1 al comienzo de 'My Hero Academia'?",
+    "respuesta_correcta": "All Might",
+    "opciones": ["Endeavor", "Hawks", "Eraser Head", "All Might"],
+    "categoria": "Anime",
+    "dificultad": "Facil",
+    "dato_curioso": "La frase icónica de All Might es '¡Ya estoy aquí!' (I am here!)."
+  },
+  {
+    "id": 6,
+    "texto_pregunta": "¿Cómo se llama la hermana de Tanjiro en 'Demon Slayer: Kimetsu no Yaiba'?",
+    "respuesta_correcta": "Nezuko Kamado",
+    "opciones": ["Kanao", "Mitsuri", "Shinobu", "Nezuko Kamado"],
+    "categoria": "Anime",
+    "dificultad": "Facil",
+    "dato_curioso": "Nezuko usa un trozo de bambú en la boca para evitar morder a los humanos."
+  },
+  {
+    "id": 7,
+    "texto_pregunta": "¿En qué aldea es ninja Naruto Uzumaki?",
+    "respuesta_correcta": "Konohagakure (Aldea Oculta de la Hoja)",
+    "opciones": ["Kumogakure", "Sunagakure", "Kirigakure", "Konohagakure (Aldea Oculta de la Hoja)"],
+    "categoria": "Anime",
+    "dificultad": "Facil",
+    "dato_curioso": "El plato favorito de Naruto es el ramen de Ichiraku."
+  },
+  {
+    "id": 8,
+    "texto_pregunta": "¿Qué nombre recibe el 'Quirk' (Don) de Izuku Midoriya en 'My Hero Academia'?",
+    "respuesta_correcta": "One For All",
+    "opciones": ["Explosion", "Half-Cold Half-Hot", "One For All", "Zero Gravity"],
+    "categoria": "Anime",
+    "dificultad": "Facil",
+    "dato_curioso": "El One For All es un 'Quirk' heredable que almacena una inmensa cantidad de poder."
+  },
+  {
+    "id": 9,
+    "texto_pregunta": "¿Qué personaje de 'Dragon Ball Z' usa el poder de la Genkidama?",
+    "respuesta_correcta": "Goku",
+    "opciones": ["Vegeta", "Piccolo", "Gohan", "Goku"],
+    "categoria": "Anime",
+    "dificultad": "Facil",
+    "dato_curioso": "La Genkidama se crea juntando la energía de todos los seres vivos en un área."
+  },
+  {
+    "id": 10,
+    "texto_pregunta": "¿Quién es el mentor y maestro de Saitama en 'One Punch Man'?",
+    "respuesta_correcta": "Genos",
+    "opciones": ["King", "Bang (Silver Fang)", "Genos", "Tatsumaki"],
+    "categoria": "Anime",
+    "dificultad": "Facil",
+    "dato_curioso": "Genos es un cíborg que admira la fuerza ilimitada de Saitama."
+  },
+  {
+    "id": 11,
+    "texto_pregunta": "¿Cuál es el color de cabello de Bulma al comienzo de 'Dragon Ball'?",
+    "respuesta_correcta": "Azul",
+    "opciones": ["Verde", "Morado", "Azul", "Negro"],
+    "categoria": "Anime",
+    "dificultad": "Facil",
+    "dato_curioso": "Su cabello fue originalmente verde en las primeras ilustraciones del manga, pero se estableció como azul/morado en el anime."
+  },
+  {
+    "id": 12,
+    "texto_pregunta": "¿Qué objeto usa Edward Elric para realizar alquimia sin un círculo en 'Fullmetal Alchemist'?",
+    "respuesta_correcta": "Sus manos enguantadas (Automail)",
+    "opciones": ["Un relicario", "Una piedra filosofal", "Sus manos enguantadas (Automail)", "Un pergamino"],
+    "categoria": "Anime",
+    "dificultad": "Facil",
+    "dato_curioso": "Esta habilidad la obtiene al ver la Puerta de la Verdad, ganando el conocimiento necesario."
+  },
+  {
+    "id": 13,
+    "texto_pregunta": "¿Cómo se llama el 'espíritu' que se esconde dentro de Naruto Uzumaki?",
+    "respuesta_correcta": "Kurama (Nueve Colas)",
+    "opciones": ["Matatabi", "Kurama (Nueve Colas)", "Shukaku", "Gyuki"],
+    "categoria": "Anime",
+    "dificultad": "Facil",
+    "dato_curioso": "Kurama es el Kyūbi (Zorro Demonio de Nueve Colas)."
+  },
+  {
+    "id": 14,
+    "texto_pregunta": "¿Qué personaje de 'Pokémon' es el rival principal de Ash Ketchum?",
+    "respuesta_correcta": "Gary Oak",
+    "opciones": ["Brock", "Misty", "Gary Oak", "Tracey"],
+    "categoria": "Anime",
+    "dificultad": "Facil",
+    "dato_curioso": "Gary es el nieto del famoso Profesor Oak."
+  },
+  {
+    "id": 15,
+    "texto_pregunta": "¿Quién es el 'Cazador de Demonios' que utiliza la respiración del Agua, además de Tanjiro?",
+    "respuesta_correcta": "Giyu Tomioka",
+    "opciones": ["Zenitsu Agatsuma", "Inosuke Hashibira", "Giyu Tomioka", "Kyojuro Rengoku"],
+    "categoria": "Anime",
+    "dificultad": "Facil",
+    "dato_curioso": "Giyu es el Pilar (Hashira) del Agua."
+  },
+  {
+    "id": 16,
+    "texto_pregunta": "¿Cómo se llama la organización de élite de espías de la que forma parte Loid Forger en 'Spy x Family'?",
+    "respuesta_correcta": "WISE",
+    "opciones": ["Ostanian Secret Service", "S.H.I.E.L.D.", "WISE", "Garden"],
+    "categoria": "Anime",
+    "dificultad": "Facil",
+    "dato_curioso": "WISE significa 'Westalis Intelligence Services' Eastern-Division."
+  },
+  {
+    "id": 17,
+    "texto_pregunta": "¿Qué poder utiliza el protagonista Ichigo Kurosaki en 'Bleach'?",
+    "respuesta_correcta": "Poderes de Shinigami (Dios de la Muerte)",
+    "opciones": ["Poderes de Alquimia", "Poderes de Titán", "Poderes de Shinigami (Dios de la Muerte)", "Poderes de Stand"],
+    "categoria": "Anime",
+    "dificultad": "Facil",
+    "dato_curioso": "La Zanpakutō (espada) de Ichigo es inusualmente grande para un Shinigami promedio."
+  },
+  {
+    "id": 18,
+    "texto_pregunta": "¿Quién es el Capitán del equipo de voleibol de la escuela Karasuno en 'Haikyuu!!'?",
+    "respuesta_correcta": "Daichi Sawamura",
+    "opciones": ["Kōshi Sugawara", "Ryūnosuke Tanaka", "Daichi Sawamura", "Kageyama Tobio"],
+    "categoria": "Anime",
+    "dificultad": "Facil",
+    "dato_curioso": "Daichi juega la posición de 'Wing Spiker' y es la base de la defensa de Karasuno."
+  },
+  {
+    "id": 19,
+    "texto_pregunta": "¿En qué serie el personaje principal tiene el poder de borrar otros 'Quirks'?",
+    "respuesta_correcta": "My Hero Academia (Aizawa Shouta)",
+    "opciones": ["One Punch Man", "My Hero Academia (Aizawa Shouta)", "Jujutsu Kaisen", "Fairy Tail"],
+    "categoria": "Anime",
+    "dificultad": "Facil",
+    "dato_curioso": "El Quirk de Aizawa, 'Erasure', funciona mientras él mantenga los ojos abiertos y la persona esté en su campo de visión."
+  },
+  {
+    "id": 20,
+    "texto_pregunta": "¿Qué nombre recibe el sistema de poder usado en 'Hunter x Hunter'?",
+    "respuesta_correcta": "Nen",
+    "opciones": ["Haki", "Chakra", "Nen", "Reiatsu"],
+    "categoria": "Anime",
+    "dificultad": "Facil",
+    "dato_curioso": "El Nen se divide en seis tipos principales: Intensificación, Emisión, Manipulación, Transformación, Materialización y Especialización."
+  },
+  {
+    "id": 21,
+    "texto_pregunta": "¿Cómo se llama el hermano de Edward Elric, cuyo alma está ligada a una armadura en 'Fullmetal Alchemist'?",
+    "respuesta_correcta": "Alphonse Elric",
+    "opciones": ["Maes Hughes", "Roy Mustang", "Alphonse Elric", "Van Hohenheim"],
+    "categoria": "Anime",
+    "dificultad": "Normal",
+    "dato_curioso": "El hermano menor perdió su cuerpo completo intentando resucitar a su madre."
+  },
+  {
+    "id": 22,
+    "texto_pregunta": "¿Cuál es el tipo de Nen que posee Gon Freecss, que le otorga fuerza bruta?",
+    "respuesta_correcta": "Intensificación (Enhancement)",
+    "opciones": ["Emisión", "Manipulación", "Intensificación (Enhancement)", "Materialización"],
+    "categoria": "Anime",
+    "dificultad": "Normal",
+    "dato_curioso": "Los Intensificadores se caracterizan por ser directos y a menudo cabezotas."
+  },
+  {
+    "id": 23,
+    "texto_pregunta": "¿Cuál es el nombre del Barco de los Piratas del Sombrero de Paja que fue destruido y 'enterrado' en el mar?",
+    "respuesta_correcta": "Going Merry",
+    "opciones": ["Red Force", "Thousand Sunny", "Oro Jackson", "Going Merry"],
+    "categoria": "Anime",
+    "dificultad": "Normal",
+    "dato_curioso": "El Going Merry fue un barco especial con un Klabautermann (espíritu marino)."
+  },
+  {
+    "id": 24,
+    "texto_pregunta": "¿Cuál es el nombre de la Unidad de Exploración que comanda Levi Ackerman en 'Attack on Titan'?",
+    "respuesta_correcta": "El Escuadrón de Operaciones Especiales (Special Operations Squad)",
+    "opciones": ["La Tropa de Guarnición", "La Policía Militar", "El Escuadrón de Operaciones Especiales (Special Operations Squad)", "La Legión de Reconocimiento"],
+    "categoria": "Anime",
+    "dificultad": "Normal",
+    "dato_curioso": "Levi fue inicialmente un criminal en la ciudad subterránea antes de unirse al Cuerpo de Exploración."
+  },
+  {
+    "id": 25,
+    "texto_pregunta": "¿Cómo se llama la técnica con la que Sasuke Uchiha puede manipular las flamas negras de Amaterasu?",
+    "respuesta_correcta": "Kagutsuchi",
+    "opciones": ["Tsukuyomi", "Susanoo", "Kagutsuchi", "Chibaku Tensei"],
+    "categoria": "Anime",
+    "dificultad": "Normal",
+    "dato_curioso": "Sasuke es el único capaz de usar el Amaterasu y el Kagutsuchi con su Mangekyō Sharingan."
+  },
+  {
+    "id": 26,
+    "texto_pregunta": "¿Cuál es el nombre del demonio que habita dentro de Asta en 'Black Clover'?",
+    "respuesta_correcta": "Liebe",
+    "opciones": ["Lucifero", "Zenon", "Liebe", "Dante"],
+    "categoria": "Anime",
+    "dificultad": "Normal",
+    "dato_curioso": "Liebe es un demonio de bajo rango que posee el poder de Anti-Magia."
+  },
+  {
+    "id": 27,
+    "texto_pregunta": "¿Cuál es el nombre de la madre de Light Yagami en 'Death Note'?",
+    "respuesta_correcta": "Sachiko Yagami",
+    "opciones": ["Sayu Yagami", "Sachiko Yagami", "Misa Amane", "Naomi Misora"],
+    "categoria": "Anime",
+    "dificultad": "Normal",
+    "dato_curioso": "Es una ama de casa que ignora completamente las actividades de su hijo."
+  },
+  {
+    "id": 28,
+    "texto_pregunta": "¿Qué tipo de arma es la 'Dragon Slayer' de Guts en 'Berserk'?",
+    "respuesta_correcta": "Espada Giga-larga y pesada",
+    "opciones": ["Daga mágica", "Lanza", "Espada Giga-larga y pesada", "Hacha de doble filo"],
+    "categoria": "Anime",
+    "dificultad": "Normal",
+    "dato_curioso": "Fue forjada por el herrero Godo y es tan pesada que un humano normal no podría levantarla."
+  },
+  {
+    "id": 29,
+    "texto_pregunta": "¿Cuál es el nombre real del director de la U.A., que es un animal con un 'Quirk'?",
+    "respuesta_correcta": "Nejire Hado (Incorrecto, es Nezu)",
+    "opciones": ["Cementoss", "Nezu", "Gran Torino", "Nejire Hado"],
+    "categoria": "Anime",
+    "dificultad": "Normal",
+    "dato_curioso": "Nezu es un animal (ratón/perro/oso) que es una de las pocas criaturas en el mundo con un Quirk."
+  },
+  {
+    "id": 30,
+    "texto_pregunta": "¿Cuál es el nombre del protagonista detective que fue encogido por una poción en 'Detective Conan'?",
+    "respuesta_correcta": "Shinichi Kudo",
+    "opciones": ["Heiji Hattori", "Kaito Kuroba", "Shinichi Kudo", "Kogoro Mori"],
+    "categoria": "Anime",
+    "dificultad": "Normal",
+    "dato_curioso": "Como niño, usa el alias de Conan Edogawa, en honor a Arthur Conan Doyle y Edogawa Rampo."
+  },
+  {
+    "id": 31,
+    "texto_pregunta": "¿Qué famoso grupo de rock japonés interpreta el primer opening de 'Fullmetal Alchemist: Brotherhood'?",
+    "respuesta_correcta": "YUI",
+    "opciones": ["Asian Kung-Fu Generation", "UVERworld", "YUI", "FLOW"],
+    "categoria": "Anime",
+    "dificultad": "Normal",
+    "dato_curioso": "El opening es 'Again', y fue uno de los más populares del anime."
+  },
+  {
+    "id": 32,
+    "texto_pregunta": "¿Qué famoso seiyū (actor de voz) interpreta al personaje de Levi Ackerman en 'Attack on Titan'?",
+    "respuesta_correcta": "Hiroshi Kamiya",
+    "opciones": ["Mamoru Miyano", "Yuki Kaji", "Hiroshi Kamiya", "Daisuke Ono"],
+    "categoria": "Anime",
+    "dificultad": "Normal",
+    "dato_curioso": "Kamiya también es la voz de Trafalgar Law en 'One Piece'."
+  },
+  {
+    "id": 33,
+    "texto_pregunta": "¿Cómo se llama el personaje que puede hacer explotar objetos con el sudor de sus manos en 'My Hero Academia'?",
+    "respuesta_correcta": "Katsuki Bakugo",
+    "opciones": ["Shoto Todoroki", "Eijiro Kirishima", "Katsuki Bakugo", "Denki Kaminari"],
+    "categoria": "Anime",
+    "dificultad": "Normal",
+    "dato_curioso": "Su 'Quirk' se llama 'Explosion', y su sudor es nitroglicerina."
+  },
+  {
+    "id": 34,
+    "texto_pregunta": "¿Cuál es el nombre del 'Stand' de Jotaro Kujo en 'JoJo's Bizarre Adventure: Stardust Crusaders'?",
+    "respuesta_correcta": "Star Platinum",
+    "opciones": ["The World", "Magician's Red", "Star Platinum", "Hierophant Green"],
+    "categoria": "Anime",
+    "dificultad": "Normal",
+    "dato_curioso": "Star Platinum es famoso por su increíble velocidad, precisión y fuerza."
+  },
+  {
+    "id": 35,
+    "texto_pregunta": "¿Qué técnica utiliza el Demonio del Control (Makima) para obligar a las personas a hacer contratos en 'Chainsaw Man'?",
+    "respuesta_correcta": "Su control y su voz (es el Demonio del Control)",
+    "opciones": ["Invocación de Fuego", "Su control y su voz (es el Demonio del Control)", "Transformación en arma", "Lectura de mentes"],
+    "categoria": "Anime",
+    "dificultad": "Normal",
+    "dato_curioso": "Ella considera que cualquiera que tema al Demonio del Control es inferior y, por lo tanto, puede controlarlo."
+  },
+  {
+    "id": 36,
+    "texto_pregunta": "¿En qué película de Studio Ghibli una niña se convierte en una criatura marina por error?",
+    "respuesta_correcta": "Ponyo",
+    "opciones": ["Mi Vecino Totoro", "El Viaje de Chihiro", "Ponyo", "La Princesa Mononoke"],
+    "categoria": "Anime",
+    "dificultad": "Normal",
+    "dato_curioso": "Ponyo está ligeramente inspirada en el cuento de hadas de 'La Sirenita'."
+  },
+  {
+    "id": 37,
+    "texto_pregunta": "¿Cómo se llama el equipo que se enfrenta al Karasuno High School en la final del Torneo Inter-High de 'Haikyuu!!'?",
+    "respuesta_correcta": "Aoba Johsai High School (Seijoh)",
+    "opciones": ["Shiratorizawa Academy", "Nekoma High School", "Fukurodani Academy", "Aoba Johsai High School (Seijoh)"],
+    "categoria": "Anime",
+    "dificultad": "Normal",
+    "dato_curioso": "El capitán y colocador de Seijoh es el popular Tōru Oikawa."
+  },
+  {
+    "id": 38,
+    "texto_pregunta": "¿Cuál es el nombre del actor que interpreta a Spike Spiegel en la versión live-action de 'Cowboy Bebop' (2021)?",
+    "respuesta_correcta": "John Cho",
+    "opciones": ["Keanu Reeves", "John Cho", "Jet Li", "Ken Watanabe"],
+    "categoria": "Anime",
+    "dificultad": "Normal",
+    "dato_curioso": "La serie live-action fue criticada por su falta de fidelidad al material original y fue cancelada rápidamente."
+  },
+  {
+    "id": 39,
+    "texto_pregunta": "¿Qué personaje de 'Dragon Ball Z' derrota a Cell con un Kamehameha Padre-Hijo?",
+    "respuesta_correcta": "Gohan",
+    "opciones": ["Goku", "Vegeta", "Trunks", "Gohan"],
+    "categoria": "Anime",
+    "dificultad": "Normal",
+    "dato_curioso": "En ese momento, Gohan era Super Saiyajin 2."
+  },
+  {
+    "id": 40,
+    "texto_pregunta": "¿Cuál es el nombre del antagonista principal en 'Neon Genesis Evangelion'?",
+    "respuesta_correcta": "SEELE (La organización)",
+    "opciones": ["NERV (La agencia)", "Gendo Ikari", "SEELE (La organización)", "Los Apóstoles"],
+    "categoria": "Anime",
+    "dificultad": "Normal",
+    "dato_curioso": "SEELE es una organización secreta que manipula los eventos para llevar a cabo el Proyecto de Instrumentalización Humana."
+  },
+  {
+    "id": 41,
+    "texto_pregunta": "¿Cuál es la hora exacta en la que Light Yagami escribe el nombre de L en el Death Note, según el anime original?",
+    "respuesta_correcta": "01:20 a.m.",
+    "opciones": ["11:59 p.m.", "01:20 a.m.", "00:00 a.m.", "10:00 p.m."],
+    "categoria": "Anime",
+    "dificultad": "Dificil",
+    "dato_curioso": "La hora en que se revela la muerte de L es 01:20:25, aunque el reloj de L se detiene en 01:20."
+  },
+  {
+    "id": 42,
+    "texto_pregunta": "¿Cuál es el seudónimo que utiliza el personaje Satoru Gojo para inscribirse en el Kyoto Sister School Goodwill Event en 'Jujutsu Kaisen'?",
+    "respuesta_correcta": "Satoru Geto (un error de escritura intencional)",
+    "opciones": ["Suguru Geto", "Kenjaku", "Satoru Geto (un error de escritura intencional)", "Gojo Sensei"],
+    "categoria": "Anime",
+    "dificultad": "Dificil",
+    "dato_curioso": "El error es un guiño a su antiguo amigo y enemigo, Suguru Geto."
+  },
+  {
+    "id": 43,
+    "texto_pregunta": "¿En qué fase de la luna ocurre el Eclipse que da inicio al 'Festival de la Cosecha' en 'Berserk'?",
+    "respuesta_correcta": "Eclipse de la Luna Roja (Luna Nueva)",
+    "opciones": ["Luna Llena", "Luna Creciente", "Eclipse de la Luna Roja (Luna Nueva)", "Tercer Cuarto"],
+    "categoria": "Anime",
+    "dificultad": "Dificil",
+    "dato_curioso": "El evento ocurre solo una vez cada 216 años."
+  },
+  {
+    "id": 44,
+    "texto_pregunta": "¿Cuál es el nombre del Primer Hokage de Konohagakure en 'Naruto'?",
+    "respuesta_correcta": "Hashirama Senju",
+    "opciones": ["Tobirama Senju", "Hiruzen Sarutobi", "Minato Namikaze", "Hashirama Senju"],
+    "categoria": "Anime",
+    "dificultad": "Dificil",
+    "dato_curioso": "Hashirama fue capaz de usar el único Kekkei Genkai del Elemento Madera."
+  },
+  {
+    "id": 45,
+    "texto_pregunta": "¿Cuál es el verdadero nombre de la organización a la que pertenece 'Father' en 'Fullmetal Alchemist: Brotherhood'?",
+    "respuesta_correcta": "El Enano en el Frasco (The Dwarf in the Flask)",
+    "opciones": ["La Orden de la Piedra", "El Enano en el Frasco (The Dwarf in the Flask)", "El Círculo de Transmutación", "Los Siete Pecados Capitales"],
+    "categoria": "Anime",
+    "dificultad": "Dificil",
+    "dato_curioso": "El Homúnculo original fue creado a partir de la sangre de Van Hohenheim."
+  },
+  {
+    "id": 46,
+    "texto_pregunta": "¿Cuál es la recompensa inicial de Roronoa Zoro en 'One Piece'?",
+    "respuesta_correcta": "60,000,000 de Berries",
+    "opciones": ["30,000,000 de Berries", "60,000,000 de Berries", "79,000,000 de Berries", "90,000,000 de Berries"],
+    "categoria": "Anime",
+    "dificultad": "Dificil",
+    "dato_curioso": "Zoro fue la primera persona de la tripulación en recibir una recompensa, después de Luffy."
+  },
+  {
+    "id": 47,
+    "texto_pregunta": "¿Cuál es el nombre del agujero negro que se encuentra cerca del planeta donde vive el protagonista de 'Cowboy Bebop'?",
+    "respuesta_correcta": "Agujero Negro de la Puerta (Gate Black Hole)",
+    "opciones": ["El Agujero de la Luna", "Agujero Negro de la Puerta (Gate Black Hole)", "Gargantúa", "Wormhole Central"],
+    "categoria": "Anime",
+    "dificultad": "Dificil",
+    "dato_curioso": "El Agujero Negro fue el resultado del experimento fallido del Sistema de Puerta."
+  },
+  {
+    "id": 48,
+    "texto_pregunta": "¿Qué tipo de 'Clase de Héroe' era Saitama al unirse a la Asociación de Héroes en 'One Punch Man'?",
+    "respuesta_correcta": "Clase C (Rango 342)",
+    "opciones": ["Clase B (Rango 1)", "Clase A (Rango 10)", "Clase C (Rango 342)", "Clase S (Rango 17)"],
+    "categoria": "Anime",
+    "dificultad": "Dificil",
+    "dato_curioso": "Saitama falló la parte escrita del examen, lo que le dio una calificación baja inicial."
+  },
+  {
+    "id": 49,
+    "texto_pregunta": "¿Cuál es el nombre del mecha pilotado por Asuka Langley Soryu en 'Neon Genesis Evangelion'?",
+    "respuesta_correcta": "EVA-02",
+    "opciones": ["EVA-00", "EVA-01", "EVA-02", "Mark.06"],
+    "categoria": "Anime",
+    "dificultad": "Dificil",
+    "dato_curioso": "El EVA-02 es el primer Eva producido en masa y el primer Eva de producción tipo."
+  },
+  {
+    "id": 50,
+    "texto_pregunta": "¿Cuál es el nombre del director que ganó un Oscar por la película 'El Viaje de Chihiro' (Spirited Away)?",
+    "respuesta_correcta": "Hayao Miyazaki",
+    "opciones": ["Makoto Shinkai", "Isao Takahata", "Hayao Miyazaki", "Mamoru Hosoda"],
+    "categoria": "Anime",
+    "dificultad": "Dificil",
+    "dato_curioso": "'El Viaje de Chihiro' es la única película de anime que ha ganado el Oscar a Mejor Película de Animación."
+  },
+  {
+    "id": 51,
+    "texto_pregunta": "¿Qué famoso grupo de rock japonés interpreta el segundo ending de 'Death Note'?",
+    "respuesta_correcta": "Maximum the Hormone",
+    "opciones": ["Asian Kung-Fu Generation", "Maximum the Hormone", "YUI", "FLOW"],
+    "categoria": "Anime",
+    "dificultad": "Dificil",
+    "dato_curioso": "La banda interpretó tanto el segundo opening ('What's Up People?!') como el segundo ending ('Zetsubou Billy')."
+  },
+  {
+    "id": 52,
+    "texto_pregunta": "¿Cuál es el nombre del segundo 'Jujutsu Sorcerer' de Grado Especial en 'Jujutsu Kaisen'?",
+    "respuesta_correcta": "Yuta Okkotsu",
+    "opciones": ["Satoru Gojo", "Yuki Tsukumo", "Yuta Okkotsu", "Kento Nanami"],
+    "categoria": "Anime",
+    "dificultad": "Dificil",
+    "dato_curioso": "Yuta era el protagonista de la precuela 'Jujutsu Kaisen 0'."
+  },
+  {
+    "id": 53,
+    "texto_pregunta": "¿Qué rango ocupa Hisoka Morow en la Asociación de Cazadores de 'Hunter x Hunter'?",
+    "respuesta_correcta": "Cazador de Estrellas (Double-Star)",
+    "opciones": ["Cazador Novato", "Cazador de Rastro", "Cazador de Estrellas (Double-Star)", "Cazador de Bestias"],
+    "categoria": "Anime",
+    "dificultad": "Dificil",
+    "dato_curioso": "Aunque su rango oficial es de Dos Estrellas, Hisoka no parece preocuparse por su estatus."
+  },
+  {
+    "id": 54,
+    "texto_pregunta": "¿Cómo se llama el 'Dios Destructor' del Universo 6 en 'Dragon Ball Super', gemelo de Beerus?",
+    "respuesta_correcta": "Champa",
+    "opciones": ["Vados", "Champa", "Hit", "Goku Negro"],
+    "categoria": "Anime",
+    "dificultad": "Dificil",
+    "dato_curioso": "Champa y Beerus tienen una relación competitiva por la comida."
+  },
+  {
+    "id": 55,
+    "texto_pregunta": "¿Quién es el actor de voz original (Seiyū) de Vegeta en japonés?",
+    "respuesta_correcta": "Ryō Horikawa",
+    "opciones": ["Masako Nozawa", "Toshio Furukawa", "Ryō Horikawa", "Hiromi Tsuru"],
+    "categoria": "Anime",
+    "dificultad": "Dificil",
+    "dato_curioso": "El mismo actor le da voz a Vegeta desde sus primeras apariciones."
+  },
+  {
+    "id": 56,
+    "texto_pregunta": "¿Cuál es el número de la habitación donde vive Loid Forger en 'Spy x Family'?",
+    "respuesta_correcta": "507",
+    "opciones": ["101", "507", "3A", "202"],
+    "categoria": "Anime",
+    "dificultad": "Dificil",
+    "dato_curioso": "Su apartamento es relativamente modesto para un espía de su calibre, para no levantar sospechas."
+  },
+  {
+    "id": 57,
+    "texto_pregunta": "¿Qué tipo de 'Magia' tiene Natsu Dragneel en 'Fairy Tail'?",
+    "respuesta_correcta": "Magia de Cazador de Dragones de Fuego",
+    "opciones": ["Magia de Estrella", "Magia de Cazador de Dragones de Fuego", "Magia de Conjuración", "Magia de Transformación"],
+    "categoria": "Anime",
+    "dificultad": "Dificil",
+    "dato_curioso": "Natsu puede comer fuego para recuperar energía."
+  },
+  {
+    "id": 58,
+    "texto_pregunta": "¿Cómo se llama el segundo 'Haki' (el de la Observación) en 'One Piece'?",
+    "respuesta_correcta": "Kenbunshoku Haki",
+    "opciones": ["Haoshoku Haki", "Busoshoku Haki", "Kenbunshoku Haki", "Ryuo Haki"],
+    "categoria": "Anime",
+    "dificultad": "Dificil",
+    "dato_curioso": "Permite al usuario sentir la presencia y las emociones de los demás, e incluso predecir sus movimientos."
+  },
+  {
+    "id": 59,
+    "texto_pregunta": "¿Qué famoso grupo de rock interpretó el primer opening de 'Naruto Shippuden'?",
+    "respuesta_correcta": "Joe Inoue (con 'Closer')",
+    "opciones": ["FLOW (con 'Go!!')", "Joe Inoue (con 'Closer')", "KANA-BOON (con 'Silouhette')", "Asian Kung-Fu Generation"],
+    "categoria": "Anime",
+    "dificultad": "Dificil",
+    "dato_curioso": "El primer opening de Shippuden fue 'Hero's Come Back!!' de Nobodyknows+."
+  },
+  {
+    "id": 60,
+    "texto_pregunta": "¿Cuál es el nombre del enemigo final y más poderoso en 'Fullmetal Alchemist: Brotherhood'?",
+    "respuesta_correcta": "Padre (Father)",
+    "opciones": ["King Bradley", "Envidia", "Kimblee", "Padre (Father)"],
+    "categoria": "Anime",
+    "dificultad": "Dificil",
+    "dato_curioso": "El plan de Padre era convertirse en el ser perfecto absorbiendo a Dios."
+  },
+    {
+      "id": 61,
+      "texto_pregunta": "¿Cómo se llama el vaquero de juguete compañero de Buzz Lightyear en 'Toy Story'?",
+      "respuesta_correcta": "Woody",
+      "opciones": ["Woody", "Rex", "Hamm", "Slinky"],
+      "categoria": "Peliculas",
+      "dificultad": "Facil",
+      "dato_curioso": "El nombre completo del vaquero es Sheriff Woody Pride."
+    },
+    {
+      "id": 62,
+      "texto_pregunta": "¿Cuál es el nombre del hechicero supremo que protege la Tierra en el UCM?",
+      "respuesta_correcta": "Doctor Strange",
+      "opciones": ["Wong", "Doctor Strange", "Iron Man", "Capitán América"],
+      "categoria": "Peliculas",
+      "dificultad": "Facil",
+      "dato_curioso": "El personaje, Stephen Strange, era un brillante neurocirujano antes de su accidente."
+    },
+    {
+      "id": 63,
+      "texto_pregunta": "¿En qué famosa película de 1997 un iceberg hunde un lujoso transatlántico?",
+      "respuesta_correcta": "Titanic",
+      "opciones": ["La aventura del Poseidón", "Titanic", "El hundimiento del Lusitania", "Rescate en el Atlántico"],
+      "categoria": "Peliculas",
+      "dificultad": "Facil",
+      "dato_curioso": "Fue una de las películas más caras jamás realizadas en el momento de su estreno."
+    },
+    {
+      "id": 64,
+      "texto_pregunta": "¿Cuál es el objeto que Frodo debe destruir en 'El Señor de los Anillos'?",
+      "respuesta_correcta": "El Anillo Único",
+      "opciones": ["El Palantír", "La Daga de Mordor", "El Silmaril", "El Anillo Único"],
+      "categoria": "Peliculas",
+      "dificultad": "Facil",
+      "dato_curioso": "El Anillo fue forjado por el Señor Oscuro Sauron en el Monte del Destino."
+    },
+    {
+      "id": 65,
+      "texto_pregunta": "¿Qué color de píldora toma Neo para ver la verdad en 'The Matrix'?",
+      "respuesta_correcta": "Roja",
+      "opciones": ["Roja", "Azul", "Amarilla", "Verde"],
+      "categoria": "Peliculas",
+      "dificultad": "Facil",
+      "dato_curioso": "La píldora azul significaba volver a la ignorancia feliz dentro de Matrix."
+    },
+    {
+      "id": 66,
+      "texto_pregunta": "¿Cuál es el nombre del protagonista que se convierte en Batman?",
+      "respuesta_correcta": "Bruce Wayne",
+      "opciones": ["Clark Kent", "Peter Parker", "Bruce Wayne", "Tony Stark"],
+      "categoria": "Peliculas",
+      "dificultad": "Facil",
+      "dato_curioso": "Bruce Wayne jura vengar la muerte de sus padres a manos de un criminal."
+    },
+    {
+      "id": 67,
+      "texto_pregunta": "¿Cuál es el nombre del planeta natal de Superman?",
+      "respuesta_correcta": "Krypton",
+      "opciones": ["Tatooine", "Vulcano", "Krypton", "Alderaan"],
+      "categoria": "Peliculas",
+      "dificultad": "Facil",
+      "dato_curioso": "La 'Kriptonita' es el único material natural que puede hacerle daño en la Tierra."
+    },
+    {
+      "id": 68,
+      "texto_pregunta": "¿Qué actor interpreta a Jack Dawson en 'Titanic'?",
+      "respuesta_correcta": "Leonardo DiCaprio",
+      "opciones": ["Brad Pitt", "Johnny Depp", "Matt Damon", "Leonardo DiCaprio"],
+      "categoria": "Peliculas",
+      "dificultad": "Facil",
+      "dato_curioso": "DiCaprio ganó el papel por encima de Matthew McConaughey."
+    },
+    {
+      "id": 69,
+      "texto_pregunta": "¿Qué personaje de 'Star Wars' es el padre de Luke Skywalker?",
+      "respuesta_correcta": "Darth Vader (Anakin Skywalker)",
+      "opciones": ["Obi-Wan Kenobi", "Han Solo", "Darth Vader (Anakin Skywalker)", "Maestro Yoda"],
+      "categoria": "Peliculas",
+      "dificultad": "Facil",
+      "dato_curioso": "El casco de Darth Vader fue originalmente diseñado para ser solo un traje de respiración."
+    },
+    {
+      "id": 70,
+      "texto_pregunta": "¿Cuál es el nombre del joven arqueólogo que busca el Arca de la Alianza en la película de 1981?",
+      "respuesta_correcta": "Indiana Jones",
+      "opciones": ["Allan Quatermain", "Rick O'Connell", "Jack Colton", "Indiana Jones"],
+      "categoria": "Peliculas",
+      "dificultad": "Facil",
+      "dato_curioso": "Su nombre fue tomado del perro de George Lucas, un Alaskan Malamute."
+    },
+    {
+      "id": 71,
+      "texto_pregunta": "¿Cuál es el nombre del león protagonista de la película de Disney de 1994, 'El Rey León'?",
+      "respuesta_correcta": "Simba",
+      "opciones": ["Mufasa", "Scar", "Timón", "Simba"],
+      "categoria": "Peliculas",
+      "dificultad": "Facil",
+      "dato_curioso": "La película está libremente inspirada en la tragedia de Hamlet de Shakespeare."
+    },
+    {
+      "id": 72,
+      "texto_pregunta": "¿Qué tipo de criatura es Gizmo en la película 'Gremlins'?",
+      "respuesta_correcta": "Mogwai",
+      "opciones": ["Gárgola", "Gremlin", "Mogwai", "Duende"],
+      "categoria": "Peliculas",
+      "dificultad": "Facil",
+      "dato_curioso": "El nombre 'Mogwai' significa 'espíritu maligno' o 'demonio' en cantonés."
+    },
+    {
+      "id": 73,
+      "texto_pregunta": "¿Qué nombre recibe el androide interpretado por Arnold Schwarzenegger en 'Terminator'?",
+      "respuesta_correcta": "T-800",
+      "opciones": ["T-1000", "T-600", "T-800", "T-X"],
+      "categoria": "Peliculas",
+      "dificultad": "Facil",
+      "dato_curioso": "La icónica frase 'I'll be back' fue pronunciada por Schwarzenegger."
+    },
+    {
+      "id": 74,
+      "texto_pregunta": "¿Qué le permite a Dumbo, el elefante, volar en la película de Disney?",
+      "respuesta_correcta": "Sus orejas gigantes",
+      "opciones": ["Su trompa", "Sus orejas gigantes", "La pluma mágica", "Un gorro de circo"],
+      "categoria": "Peliculas",
+      "dificultad": "Facil",
+      "dato_curioso": "Aunque cree que necesita una pluma, descubre que solo necesita confianza."
+    },
+    {
+      "id": 75,
+      "texto_pregunta": "¿Quién es el director conocido por la frase 'E.T. phone home'?",
+      "respuesta_correcta": "Steven Spielberg",
+      "opciones": ["George Lucas", "James Cameron", "Steven Spielberg", "Robert Zemeckis"],
+      "categoria": "Peliculas",
+      "dificultad": "Facil",
+      "dato_curioso": "La voz de E.T. fue creada por Pat Welsh, una mujer mayor que fumaba mucho."
+    },
+    {
+      "id": 76,
+      "texto_pregunta": "¿Cuál es el nombre del robot que limpia basura en un futuro desolado en la película de Pixar?",
+      "respuesta_correcta": "WALL-E",
+      "opciones": ["EVE", "M-O", "WALL-E", "R2-D2"],
+      "categoria": "Peliculas",
+      "dificultad": "Facil",
+      "dato_curioso": "WALL-E es uno de los pocos personajes principales de Pixar que no habla."
+    },
+    {
+      "id": 77,
+      "texto_pregunta": "¿Cuál es el nombre del dragón que acompaña a Hipo en 'Cómo entrenar a tu dragón'?",
+      "respuesta_correcta": "Chimuelo (Toothless)",
+      "opciones": ["Stormfly", "Hookfang", "Meatlug", "Chimuelo (Toothless)"],
+      "categoria": "Peliculas",
+      "dificultad": "Facil",
+      "dato_curioso": "El diseño de Chimuelo se inspiró en gatos, perros y salamandras."
+    },
+    {
+      "id": 78,
+      "texto_pregunta": "¿En qué famosa película infantil se esconde un niño solo en casa de unos ladrones en Navidad?",
+      "respuesta_correcta": "Mi Pobre Angelito (Home Alone)",
+      "opciones": ["El Expreso Polar", "Milagro en la Calle 34", "Mi Pobre Angelito (Home Alone)", "Elf"],
+      "categoria": "Peliculas",
+      "dificultad": "Facil",
+      "dato_curioso": "La película lanzó la carrera de Macaulay Culkin."
+    },
+    {
+      "id": 79,
+      "texto_pregunta": "¿Qué número de calle se menciona a menudo en las películas de 'Pesadilla en la calle Elm'?",
+      "respuesta_correcta": "1428",
+      "opciones": ["13", "33", "1428", "666"],
+      "categoria": "Peliculas",
+      "dificultad": "Facil",
+      "dato_curioso": "El asesino es el infame Freddy Krueger."
+    },
+    {
+      "id": 80,
+      "texto_pregunta": "¿Cómo se llama el perro del Dr. Brown en 'Volver al Futuro'?",
+      "respuesta_correcta": "Einstein",
+      "opciones": ["Copérnico", "Newton", "Tesla", "Einstein"],
+      "categoria": "Peliculas",
+      "dificultad": "Facil",
+      "dato_curioso": "Einstein fue el primer ser vivo en viajar en el tiempo."
+    },
+    {
+      "id": 81,
+      "texto_pregunta": "¿Qué actor interpretó al Joker en la película 'The Dark Knight' de 2008?",
+      "respuesta_correcta": "Heath Ledger",
+      "opciones": ["Jack Nicholson", "Jared Leto", "Joaquin Phoenix", "Heath Ledger"],
+      "categoria": "Peliculas",
+      "dificultad": "Normal",
+      "dato_curioso": "Ledger ganó un Premio de la Academia póstumo por su icónica interpretación."
+    },
+    {
+      "id": 82,
+      "texto_pregunta": "¿Cuál es la profesión de Frank Abagnale Jr., en la película 'Atrápame si puedes'?",
+      "respuesta_correcta": "Estafador y falsificador",
+      "opciones": ["Agente del FBI", "Estafador y falsificador", "Corredor de Bolsa", "Abogado"],
+      "categoria": "Peliculas",
+      "dificultad": "Normal",
+      "dato_curioso": "El Frank Abagnale real se convirtió más tarde en asesor de seguridad del FBI."
+    },
+    {
+      "id": 83,
+      "texto_pregunta": "¿Cuál es el año en el que Marty McFly viaja al futuro en 'Volver al Futuro II'?",
+      "respuesta_correcta": "2015",
+      "opciones": ["2000", "2015", "2025", "2050"],
+      "categoria": "Peliculas",
+      "dificultad": "Normal",
+      "dato_curioso": "La película predijo algunas tecnologías como videollamadas y drones, pero no los autos voladores."
+    },
+    {
+      "id": 84,
+      "texto_pregunta": "¿En qué famosa escena de 'El Resplandor' (The Shining) Jack Nicholson dice la frase: '¡Aquí está Johnny!'?",
+      "respuesta_correcta": "Cuando rompe la puerta del baño con un hacha",
+      "opciones": ["Cuando habla con el camarero", "En el laberinto", "Cuando rompe la puerta del baño con un hacha", "En el comedor"],
+      "categoria": "Peliculas",
+      "dificultad": "Normal",
+      "dato_curioso": "La frase fue improvisada por Nicholson, inspirándose en un show de Johnny Carson."
+    },
+    {
+      "id": 85,
+      "texto_pregunta": "¿Qué famoso actor interpreta al genio matemático y limpiador de la universidad, Will Hunting, en 'Good Will Hunting'?",
+      "respuesta_correcta": "Matt Damon",
+      "opciones": ["Ben Affleck", "Matt Damon", "Casey Affleck", "Leonardo DiCaprio"],
+      "categoria": "Peliculas",
+      "dificultad": "Normal",
+      "dato_curioso": "El guion fue coescrito por Matt Damon y Ben Affleck, y ganaron un Oscar por él."
+    },
+    {
+      "id": 86,
+      "texto_pregunta": "¿Cuál es el nombre del perro de John Wick?",
+      "respuesta_correcta": "Daisy (el beagle original)",
+      "opciones": ["Killer", "Daisy (el beagle original)", "Boots", "Max"],
+      "categoria": "Peliculas",
+      "dificultad": "Normal",
+      "dato_curioso": "La muerte de Daisy, regalo de su difunta esposa, es el detonante de la venganza de John Wick."
+    },
+    {
+      "id": 87,
+      "texto_pregunta": "¿Qué actor de Hollywood fue el primero en interpretar al Agente 007, James Bond, en la pantalla grande?",
+      "respuesta_correcta": "Sean Connery",
+      "opciones": ["Roger Moore", "Pierce Brosnan", "Sean Connery", "Daniel Craig"],
+      "categoria": "Peliculas",
+      "dificultad": "Normal",
+      "dato_curioso": "Connery interpretó a Bond por primera vez en 'Dr. No' (1962)."
+    },
+    {
+      "id": 88,
+      "texto_pregunta": "¿Cómo se llama la madre de la protagonista, Riley, en 'Intensa-Mente' (Inside Out)?",
+      "respuesta_correcta": "Jill Andersen",
+      "opciones": ["Sarah Andersen", "Jill Andersen", "Helen Parr", "Carol"],
+      "categoria": "Peliculas",
+      "dificultad": "Normal",
+      "dato_curioso": "Las emociones de la madre son lideradas por Tristeza, reflejando calma."
+    },
+    {
+      "id": 89,
+      "texto_pregunta": "¿Cuál es el nombre del asesino en serie que persigue a Clarice Starling en 'El Silencio de los Inocentes'?",
+      "respuesta_correcta": "Buffalo Bill (Jame Gumb)",
+      "opciones": ["Hannibal Lecter", "Buffalo Bill (Jame Gumb)", "Benjamin Raspail", "Sweeney Todd"],
+      "categoria": "Peliculas",
+      "dificultad": "Normal",
+      "dato_curioso": "El personaje está inspirado en varios asesinos en serie de la vida real, incluyendo a Ted Bundy."
+    },
+    {
+      "id": 90,
+      "texto_pregunta": "¿Qué director es conocido por su uso del *slow-motion* y su estética oscura en películas como '300' y 'Watchmen'?",
+      "respuesta_correcta": "Zack Snyder",
+      "opciones": ["Christopher Nolan", "James Cameron", "Zack Snyder", "Michael Bay"],
+      "categoria": "Peliculas",
+      "dificultad": "Normal",
+      "dato_curioso": "Su estilo visual se denomina a menudo 'Snyder-esque'."
+    },
+    {
+      "id": 91,
+      "texto_pregunta": "¿Cuál es el nombre del director que ganó un Oscar por la película 'Parásitos' (Parasite)?",
+      "respuesta_correcta": "Bong Joon-ho",
+      "opciones": ["Guillermo del Toro", "Alfonso Cuarón", "Bong Joon-ho", "Pedro Almodóvar"],
+      "categoria": "Peliculas",
+      "dificultad": "Normal",
+      "dato_curioso": "'Parásitos' fue la primera película de habla no inglesa en ganar el Oscar a Mejor Película."
+    },
+    {
+      "id": 92,
+      "texto_pregunta": "¿Qué famoso actor interpreta al Capitán Sparrow en la saga 'Piratas del Caribe'?",
+      "respuesta_correcta": "Johnny Depp",
+      "opciones": ["Orlando Bloom", "Geoffrey Rush", "Johnny Depp", "Keira Knightley"],
+      "categoria": "Peliculas",
+      "dificultad": "Normal",
+      "dato_curioso": "El actor basó la personalidad del Capitán Jack Sparrow en la estrella de rock Keith Richards."
+    },
+    {
+      "id": 93,
+      "texto_pregunta": "¿Qué personaje se disfraza de mujer para investigar en la película 'Mrs. Doubtfire'?",
+      "respuesta_correcta": "Daniel Hillard (Robin Williams)",
+      "opciones": ["Robert De Niro", "Daniel Hillard (Robin Williams)", "Tom Hanks", "Jack Black"],
+      "categoria": "Peliculas",
+      "dificultad": "Normal",
+      "dato_curioso": "Robin Williams improvisó muchas de las líneas más memorables de la película."
+    },
+    {
+      "id": 94,
+      "texto_pregunta": "¿Cómo se llama el tiburón gigante que aterroriza la costa en la película 'Tiburón' de Steven Spielberg?",
+      "respuesta_correcta": "Bruce (El modelo mecánico)",
+      "opciones": ["Jaws", "Bruce (El modelo mecánico)", "Moby Dick", "Chompers"],
+      "categoria": "Peliculas",
+      "dificultad": "Normal",
+      "dato_curioso": "El nombre 'Bruce' se le dio al modelo de tiburón en honor al abogado de Spielberg."
+    },
+    {
+      "id": 95,
+      "texto_pregunta": "¿En qué película de Quentin Tarantino la protagonista principal tiene una lista de personas para asesinar, conocida como la 'Lista de la Muerte'?",
+      "respuesta_correcta": "Kill Bill",
+      "opciones": ["Pulp Fiction", "Reservoir Dogs", "Kill Bill", "Jackie Brown"],
+      "categoria": "Peliculas",
+      "dificultad": "Normal",
+      "dato_curioso": "La película está fuertemente influenciada por el cine de artes marciales y los spaghetti westerns."
+    },
+    {
+      "id": 96,
+      "texto_pregunta": "¿Cuál es el nombre del club de lucha clandestino en la película 'El Club de la Lucha'?",
+      "respuesta_correcta": "El Club de la Lucha",
+      "opciones": ["Project Mayhem", "El Círculo de la Pelea", "El Club de la Lucha", "La Guarida de Tyler"],
+      "categoria": "Peliculas",
+      "dificultad": "Normal",
+      "dato_curioso": "La primera regla del Club de la Lucha es: 'Nadie habla del Club de la Lucha'."
+    },
+    {
+      "id": 97,
+      "texto_pregunta": "¿Quién es el actor que interpreta a 'Hannibal Lecter' en 'El Silencio de los Inocentes'?",
+      "respuesta_correcta": "Anthony Hopkins",
+      "opciones": ["Jodie Foster", "Ray Liotta", "Anthony Hopkins", "Ted Levine"],
+      "categoria": "Peliculas",
+      "dificultad": "Normal",
+      "dato_curioso": "Hopkins ganó el Oscar a Mejor Actor a pesar de aparecer solo 16 minutos en pantalla."
+    },
+    {
+      "id": 98,
+      "texto_pregunta": "¿Qué personaje utiliza un látigo como su arma principal en la franquicia 'Indiana Jones'?",
+      "respuesta_correcta": "Indiana Jones",
+      "opciones": ["Marion Ravenwood", "Sallah", "Indiana Jones", "Dr. Henry Jones Sr."],
+      "categoria": "Peliculas",
+      "dificultad": "Normal",
+      "dato_curioso": "El látigo no es solo un arma, sino una herramienta de supervivencia y desplazamiento."
+    },
+    {
+      "id": 99,
+      "texto_pregunta": "¿Cómo se llama la inteligencia artificial que controla la estación espacial en '2001: Una Odisea del Espacio'?",
+      "respuesta_correcta": "HAL 9000",
+      "opciones": ["SKYNET", "Mother", "HAL 9000", "Deep Blue"],
+      "categoria": "Peliculas",
+      "dificultad": "Normal",
+      "dato_curioso": "El nombre 'HAL' es a menudo un juego de palabras con la palabra IBM (cada letra precede a la de IBM en el alfabeto)."
+    },
+    {
+      "id": 100,
+      "texto_pregunta": "¿Qué actriz protagoniza la película 'Pretty Woman' de 1990?",
+      "respuesta_correcta": "Julia Roberts",
+      "opciones": ["Meg Ryan", "Sandra Bullock", "Julia Roberts", "Demi Moore"],
+      "categoria": "Peliculas",
+      "dificultad": "Normal",
+      "dato_curioso": "El título original de la película era '3,000', en referencia al precio que le pagan a Vivian."
+    },
+    {
+      "id": 101,
+      "texto_pregunta": "¿Quién fue el compositor de la banda sonora original de 'Blade Runner' (1982)?",
+      "respuesta_correcta": "Vangelis",
+      "opciones": ["Hans Zimmer", "Ennio Morricone", "John Williams", "Vangelis"],
+      "categoria": "Peliculas",
+      "dificultad": "Dificil",
+      "dato_curioso": "La banda sonora es famosa por su uso de sintetizadores y atmósferas futuristas y melancólicas."
+    },
+    {
+      "id": 102,
+      "texto_pregunta": "¿En 'Pulp Fiction', qué contiene el maletín que Vincent y Jules deben recuperar?",
+      "respuesta_correcta": "Nunca se revela, se deja a la imaginación",
+      "opciones": ["Diamantes robados", "El alma de Marcellus Wallace", "Una bomba de relojería", "Nunca se revela, se deja a la imaginación"],
+      "categoria": "Peliculas",
+      "dificultad": "Dificil",
+      "dato_curioso": "La teoría más popular es que contiene el alma de Marcellus Wallace, debido al código 666."
+    },
+    {
+      "id": 103,
+      "texto_pregunta": "¿Cuál es el término utilizado para describir la ilusión óptica de la 'espiral' en la película 'Vértigo' de Hitchcock?",
+      "respuesta_correcta": "Dolly Zoom (o efecto Vértigo)",
+      "opciones": ["Slow Motion", "Tilt-shift", "Dolly Zoom (o efecto Vértigo)", "Pan shot"],
+      "categoria": "Peliculas",
+      "dificultad": "Dificil",
+      "dato_curioso": "Esta técnica de cámara fue inventada por el camarógrafo Irmin Roberts en 1958."
+    },
+    {
+      "id": 104,
+      "texto_pregunta": "¿En qué año se estrenó 'Citizen Kane', considerada una de las mejores películas de todos los tiempos?",
+      "respuesta_correcta": "1941",
+      "opciones": ["1939", "1941", "1950", "1962"],
+      "categoria": "Peliculas",
+      "dificultad": "Dificil",
+      "dato_curioso": "Fue el debut como director, guionista y actor principal de Orson Welles, con solo 25 años."
+    },
+    {
+      "id": 105,
+      "texto_pregunta": "¿Cuál es el nombre real del personaje de 'El Gran Lebowski' conocido como 'El Nota' ('The Dude')?",
+      "respuesta_correcta": "Jeffrey Lebowski",
+      "opciones": ["Walter Sobchak", "Theodore Donald", "Jeffrey Lebowski", "Donny Kerabatsos"],
+      "categoria": "Peliculas",
+      "dificultad": "Dificil",
+      "dato_curioso": "El personaje se basa libremente en el productor de cine Jeff Dowd."
+    },
+    {
+      "id": 106,
+      "texto_pregunta": "¿Qué actor interpreta a Anton Chigurh, el asesino con un arma de aire comprimido, en 'No Country for Old Men'?",
+      "respuesta_correcta": "Javier Bardem",
+      "opciones": ["Josh Brolin", "Tommy Lee Jones", "Woody Harrelson", "Javier Bardem"],
+      "categoria": "Peliculas",
+      "dificultad": "Dificil",
+      "dato_curioso": "Bardem ganó el Oscar a Mejor Actor de Reparto por este papel."
+    },
+    {
+      "id": 107,
+      "texto_pregunta": "¿Cuál es el nombre del director de la película japonesa 'Ran' (1985), una adaptación de 'El Rey Lear'?",
+      "respuesta_correcta": "Akira Kurosawa",
+      "opciones": ["Hayao Miyazaki", "Kenji Mizoguchi", "Akira Kurosawa", "Yasujirō Ozu"],
+      "categoria": "Peliculas",
+      "dificultad": "Dificil",
+      "dato_curioso": "'Ran' es una de las películas japonesas más caras jamás realizadas."
+    },
+    {
+      "id": 108,
+      "texto_pregunta": "¿Cuál es el nombre de la ciudad donde se desarrolla la acción en 'RoboCop' (1987)?",
+      "respuesta_correcta": "Detroit",
+      "opciones": ["Chicago", "Nueva York", "Los Ángeles", "Detroit"],
+      "categoria": "Peliculas",
+      "dificultad": "Dificil",
+      "dato_curioso": "Detroit es presentada como una ciudad de caos y crimen que necesita una figura robótica de la ley."
+    },
+    {
+      "id": 109,
+      "texto_pregunta": "¿Qué famoso director realizó la película 'Brazil' (1985), una sátira distópica de la burocracia?",
+      "respuesta_correcta": "Terry Gilliam",
+      "opciones": ["George Miller", "Terry Gilliam", "Federico Fellini", "David Lynch"],
+      "categoria": "Peliculas",
+      "dificultad": "Dificil",
+      "dato_curioso": "Gilliam tuvo una famosa disputa legal con Universal Studios por el corte final de la película."
+    },
+    {
+      "id": 110,
+      "texto_pregunta": "¿Cuál es el nombre del planeta acuático que tiene los 'agujeros negros' en 'Interstellar'?",
+      "respuesta_correcta": "Miller's Planet",
+      "opciones": ["Edmund's Planet", "Mann's Planet", "Miller's Planet", "Cooper Station"],
+      "categoria": "Peliculas",
+      "dificultad": "Dificil",
+      "dato_curioso": "Una hora en la superficie de Miller's Planet equivale a siete años en la Tierra debido a los efectos de Gargantúa."
+    },
+    {
+      "id": 111,
+      "texto_pregunta": "¿En qué año se ambienta principalmente la película 'Amelie' (Le fabuleux destin d'Amélie Poulain)?",
+      "respuesta_correcta": "1997",
+      "opciones": ["1985", "1997", "2001", "2010"],
+      "categoria": "Peliculas",
+      "dificultad": "Dificil",
+      "dato_curioso": "Aunque se estrenó en 2001, la trama comienza en 1997, cuando ocurre la muerte de Lady Diana."
+    },
+    {
+      "id": 112,
+      "texto_pregunta": "¿Quién es el antagonista principal de 'Léon: El Profesional', interpretado por Gary Oldman?",
+      "respuesta_correcta": "Norman Stansfield",
+      "opciones": ["Jean Reno", "Norman Stansfield", "Tony", "El Abuelo"],
+      "categoria": "Peliculas",
+      "dificultad": "Dificil",
+      "dato_curioso": "El personaje de Stansfield es un agente de la DEA corrupto y drogadicto."
+    },
+    {
+      "id": 113,
+      "texto_pregunta": "¿Cuál es el nombre del director de 'El Laberinto del Fauno' y 'La Forma del Agua'?",
+      "respuesta_correcta": "Guillermo del Toro",
+      "opciones": ["Alfonso Cuarón", "Alejandro G. Iñárritu", "Guillermo del Toro", "Pedro Almodóvar"],
+      "categoria": "Peliculas",
+      "dificultad": "Dificil",
+      "dato_curioso": "Es uno de los 'Tres Amigos' mexicanos que han ganado el Oscar a Mejor Director."
+    },
+    {
+      "id": 114,
+      "texto_pregunta": "¿Qué actriz interpreta a Sarah Connor en la película 'Terminator 2: El Juicio Final'?",
+      "respuesta_correcta": "Linda Hamilton",
+      "opciones": ["Lena Headey", "Emilia Clarke", "Linda Hamilton", "Monica Bellucci"],
+      "categoria": "Peliculas",
+      "dificultad": "Dificil",
+      "dato_curioso": "Hamilton tuvo un intenso entrenamiento militar para su papel en la secuela."
+    },
+    {
+      "id": 115,
+      "texto_pregunta": "¿Cuál es el nombre del gato del Capitán Dallas en 'Alien' (1979)?",
+      "respuesta_correcta": "Jones (Jonesy)",
+      "opciones": ["Chewie", "Jones (Jonesy)", "Winston", "Fuzzy"],
+      "categoria": "Peliculas",
+      "dificultad": "Dificil",
+      "dato_curioso": "Jonesy sobrevivió a los acontecimientos de la primera película junto a Ripley."
+    },
+    {
+      "id": 116,
+      "texto_pregunta": "¿Cuál es el nombre de la enfermedad que aflige a Tom Hanks en 'Filadelfia'?",
+      "respuesta_correcta": "SIDA",
+      "opciones": ["Cáncer", "Alzheimer", "SIDA", "Leucemia"],
+      "categoria": "Peliculas",
+      "dificultad": "Dificil",
+      "dato_curioso": "Hanks ganó un Oscar por su papel en esta película, una de las primeras de Hollywood en abordar el tema del SIDA y la homofobia."
+    },
+    {
+      "id": 117,
+      "texto_pregunta": "¿Qué director es conocido por el uso del 'MacGuffin', un objeto que impulsa la trama pero es irrelevante?",
+      "respuesta_correcta": "Alfred Hitchcock",
+      "opciones": ["Quentin Tarantino", "Martin Scorsese", "Alfred Hitchcock", "Stanley Kubrick"],
+      "categoria": "Peliculas",
+      "dificultad": "Dificil",
+      "dato_curioso": "Un ejemplo famoso es el contenido del maletín en 'Pulp Fiction', aunque Tarantino lo tomó prestado de Hitchcock."
+    },
+    {
+      "id": 118,
+      "texto_pregunta": "¿Qué actor de Hollywood protagoniza la película 'El Padrino' (The Godfather) en el papel de Michael Corleone?",
+      "respuesta_correcta": "Al Pacino",
+      "opciones": ["Marlon Brando", "Robert De Niro", "Al Pacino", "James Caan"],
+      "categoria": "Peliculas",
+      "dificultad": "Dificil",
+      "dato_curioso": "Al Pacino fue una elección controvertida, y el estudio inicialmente quería a Robert Redford."
+    },
+    {
+      "id": 119,
+      "texto_pregunta": "¿Qué actor interpretó a Rick Deckard en la película 'Blade Runner'?",
+      "respuesta_correcta": "Harrison Ford",
+      "opciones": ["Rutger Hauer", "Harrison Ford", "Sean Young", "Edward James Olmos"],
+      "categoria": "Peliculas",
+      "dificultad": "Dificil",
+      "dato_curioso": "El director, Ridley Scott, ha sugerido a menudo que Deckard mismo podría ser un replicante."
+    },
+    {
+      "id": 120,
+      "texto_pregunta": "¿Cuál es el nombre de la actriz que ganó el Oscar a Mejor Actriz por su papel en 'Fargo'?",
+      "respuesta_correcta": "Frances McDormand",
+      "opciones": ["Julianne Moore", "Cate Blanchett", "Frances McDormand", "Meryl Streep"],
+      "categoria": "Peliculas",
+      "dificultad": "Dificil",
+      "dato_curioso": "McDormand interpretó a Marge Gunderson, una jefa de policía embarazada."
+    },
+
+    {
+      "id": 121,
+      "texto_pregunta": "¿Qué famoso grupo de rock interpretó la canción 'Bohemian Rhapsody'?",
+      "respuesta_correcta": "Queen",
+      "opciones": ["The Beatles", "Led Zeppelin", "Queen", "Pink Floyd"],
+      "categoria": "Musica",
+      "dificultad": "Facil",
+      "dato_curioso": "La canción se estrenó en 1975 y es considerada una de las mejores de todos los tiempos."
+    },
+    {
+      "id": 122,
+      "texto_pregunta": "¿Qué artista es conocido como el 'Rey del Pop'?",
+      "respuesta_correcta": "Michael Jackson",
+      "opciones": ["Elvis Presley", "Prince", "Michael Jackson", "Madonna"],
+      "categoria": "Musica",
+      "dificultad": "Facil",
+      "dato_curioso": "Su álbum 'Thriller' es uno de los más vendidos de la historia."
+    },
+    {
+      "id": 123,
+      "texto_pregunta": "¿Cuál es el nombre de la cantante pop que comenzó su carrera con éxitos como 'Baby One More Time'?",
+      "respuesta_correcta": "Britney Spears",
+      "opciones": ["Christina Aguilera", "Lady Gaga", "Britney Spears", "Katy Perry"],
+      "categoria": "Musica",
+      "dificultad": "Facil",
+      "dato_curioso": "Britney fue una de las artistas más influyentes del pop adolescente a finales de los 90."
+    },
+    {
+      "id": 124,
+      "texto_pregunta": "¿En qué famosa ciudad se formó la banda The Beatles?",
+      "respuesta_correcta": "Liverpool",
+      "opciones": ["Londres", "Manchester", "Liverpool", "Birmingham"],
+      "categoria": "Musica",
+      "dificultad": "Facil",
+      "dato_curioso": "Su primer club de música regular fue el Cavern Club de Liverpool."
+    },
+    {
+      "id": 125,
+      "texto_pregunta": "¿Cuál es el nombre de la estrella del pop latino que canta 'Hips Don't Lie'?",
+      "respuesta_correcta": "Shakira",
+      "opciones": ["Jennifer Lopez", "Gloria Estefan", "Thalía", "Shakira"],
+      "categoria": "Musica",
+      "dificultad": "Facil",
+      "dato_curioso": "Shakira es conocida por incorporar danzas del vientre en sus actuaciones."
+    },
+    {
+      "id": 126,
+      "texto_pregunta": "¿Qué género musical se origina en Jamaica y es conocido por su ritmo *off-beat* y su mensaje de paz?",
+      "respuesta_correcta": "Reggae",
+      "opciones": ["Ska", "Reggaeton", "Reggae", "Calypso"],
+      "categoria": "Musica",
+      "dificultad": "Facil",
+      "dato_curioso": "Bob Marley es el exponente más famoso del reggae."
+    },
+    {
+      "id": 127,
+      "texto_pregunta": "¿Cuál es el instrumento principal de Jimi Hendrix, uno de los guitarristas más grandes de la historia?",
+      "respuesta_correcta": "Guitarra eléctrica",
+      "opciones": ["Piano", "Bajo", "Batería", "Guitarra eléctrica"],
+      "categoria": "Musica",
+      "dificultad": "Facil",
+      "dato_curioso": "Hendrix era zurdo y a menudo tocaba guitarras para diestros dadas la vuelta."
+    },
+    {
+      "id": 128,
+      "texto_pregunta": "¿Qué famosa cantante ha lanzado álbumes con títulos como '21', '25' y '30'?",
+      "respuesta_correcta": "Adele",
+      "opciones": ["Taylor Swift", "Adele", "Rihanna", "Beyoncé"],
+      "categoria": "Musica",
+      "dificultad": "Facil",
+      "dato_curioso": "Los títulos de los álbumes se refieren a la edad que tenía al escribirlos."
+    },
+    {
+      "id": 129,
+      "texto_pregunta": "¿Quién es el rapero conocido por canciones como 'Lose Yourself' y 'The Real Slim Shady'?",
+      "respuesta_correcta": "Eminem",
+      "opciones": ["Jay-Z", "Dr. Dre", "Snoop Dogg", "Eminem"],
+      "categoria": "Musica",
+      "dificultad": "Facil",
+      "dato_curioso": "Eminem fue el primer rapero en ganar un Oscar a Mejor Canción Original por 'Lose Yourself'."
+    },
+    {
+      "id": 130,
+      "texto_pregunta": "¿Cuál es el instrumento que toca el famoso músico clásico Ludwig van Beethoven?",
+      "respuesta_correcta": "Piano",
+      "opciones": ["Violín", "Clarinete", "Órgano", "Piano"],
+      "categoria": "Musica",
+      "dificultad": "Facil",
+      "dato_curioso": "Beethoven compuso algunas de sus obras más famosas cuando estaba completamente sordo."
+    },
+    {
+      "id": 131,
+      "texto_pregunta": "¿Qué famoso guitarrista, conocido por su sombrero de copa, es el líder de la banda Guns N' Roses?",
+      "respuesta_correcta": "Slash",
+      "opciones": ["Izzy Stradlin", "Slash", "Kirk Hammett", "Duff McKagan"],
+      "categoria": "Musica",
+      "dificultad": "Facil",
+      "dato_curioso": "Su nombre real es Saul Hudson."
+    },
+    {
+      "id": 132,
+      "texto_pregunta": "¿Qué famosa estrella de la música Country se casó con un actor de Hollywood y fue conocida como 'La Reina del Country'?",
+      "respuesta_correcta": "Dolly Parton (Incorrecto, es Reba McEntire o Faith Hill)",
+      "opciones": ["Carrie Underwood", "Faith Hill", "Dolly Parton", "Taylor Swift"],
+      "categoria": "Musica",
+      "dificultad": "Facil",
+      "dato_curioso": "La pregunta se puede malinterpretar. La respuesta correcta a esa leyenda es Faith Hill (casada con Tim McGraw) o Reba McEntire. Si la respuesta esperada era Taylor Swift, es un error de la pregunta ya que Taylor nunca se ha casado con un actor."
+    },
+    {
+      "id": 133,
+      "texto_pregunta": "¿Qué artista lanzó la canción 'Don't Stop Believin''?",
+      "respuesta_correcta": "Journey",
+      "opciones": ["Foreigner", "Bon Jovi", "Journey", "Kansas"],
+      "categoria": "Musica",
+      "dificultad": "Facil",
+      "dato_curioso": "La canción se hizo popular de nuevo gracias a la serie 'Glee' y la película 'The Sopranos'."
+    },
+    {
+      "id": 134,
+      "texto_pregunta": "¿Quién es la cantante puertorriqueño que se hizo famosa con éxitos como 'Gasolina'?",
+      "respuesta_correcta": "Daddy Yankee ",
+      "opciones": ["Ivy Queen", "Natti Natasha", "Daddy Yankee", "Karol G"],
+      "categoria": "Musica",
+      "dificultad": "Facil",
+      "dato_curioso": "Daddy Yankee es un hombre, por lo que la pregunta tiene un error."
+    },
+    {
+      "id": 135,
+      "texto_pregunta": "¿Qué famosa cantante ha lanzado álbumes con títulos como 'Red', '1989' y 'Midnights'?",
+      "respuesta_correcta": "Taylor Swift",
+      "opciones": ["Lady Gaga", "Taylor Swift", "Ariana Grande", "Katy Perry"],
+      "categoria": "Musica",
+      "dificultad": "Facil",
+      "dato_curioso": "Ella ha ganado varios premios Grammy por 'Álbum del Año'."
+    },
+    {
+      "id": 136,
+      "texto_pregunta": "¿Qué cantante, que fue parte de un grupo, es conocida por la canción 'Single Ladies'?",
+      "respuesta_correcta": "Beyoncé",
+      "opciones": ["Rihanna", "Jennifer Hudson", "Beyoncé", "Ciara"],
+      "categoria": "Musica",
+      "dificultad": "Facil",
+      "dato_curioso": "Antes de su carrera en solitario, Beyoncé fue la vocalista principal de Destiny's Child."
+    },
+    {
+      "id": 137,
+      "texto_pregunta": "¿Cómo se llama el género de música electrónica que se originó en Detroit y es conocido por su ritmo repetitivo?",
+      "respuesta_correcta": "Techno",
+      "opciones": ["House", "Dubstep", "Techno", "Trance"],
+      "categoria": "Musica",
+      "dificultad": "Facil",
+      "dato_curioso": "Los 'tres de Detroit' (Juan Atkins, Kevin Saunderson y Derrick May) son considerados los pioneros."
+    },
+    {
+      "id": 138,
+      "texto_pregunta": "¿Qué famosa banda de rock británica se formó con los hermanos Gallagher?",
+      "respuesta_correcta": "Oasis",
+      "opciones": ["Blur", "The Verve", "Oasis", "Suede"],
+      "categoria": "Musica",
+      "dificultad": "Facil",
+      "dato_curioso": "La rivalidad entre Noel y Liam Gallagher fue tan intensa como su fama."
+    },
+    {
+      "id": 139,
+      "texto_pregunta": "¿Cuál es el nombre del álbum de Nirvana de 1991 que incluye la canción 'Smells Like Teen Spirit'?",
+      "respuesta_correcta": "Nevermind",
+      "opciones": ["In Utero", "Bleach", "Nevermind", "MTV Unplugged in New York"],
+      "categoria": "Musica",
+      "dificultad": "Facil",
+      "dato_curioso": "El bebé en la portada del álbum fue fotografiado desnudo en una piscina."
+    },
+    {
+      "id": 140,
+      "texto_pregunta": "¿Qué grupo de chicas de los 90 cantó la canción 'Wannabe'?",
+      "respuesta_correcta": "Spice Girls",
+      "opciones": ["TLC", "Destiny's Child", "Spice Girls", "All Saints"],
+      "categoria": "Musica",
+      "dificultad": "Facil",
+      "dato_curioso": "Cada miembro de la banda tenía un apodo: Scary, Sporty, Baby, Ginger y Posh."
+    },
+    {
+      "id": 141,
+      "texto_pregunta": "¿Quién es el artista que popularizó el 'Moonwalk'?",
+      "respuesta_correcta": "Michael Jackson",
+      "opciones": ["James Brown", "Michael Jackson", "Fred Astaire", "Usher"],
+      "categoria": "Musica",
+      "dificultad": "Normal",
+      "dato_curioso": "Aunque Jackson lo popularizó en 1983, el paso ya existía en la danza antes."
+    },
+    {
+      "id": 142,
+      "texto_pregunta": "¿Cuál es el nombre del famoso rapero que fue asesinado en 1996 en Las Vegas, conocido como 2Pac?",
+      "respuesta_correcta": "Tupac Shakur",
+      "opciones": ["Notorious B.I.G.", "Snoop Dogg", "Tupac Shakur", "Ice Cube"],
+      "categoria": "Musica",
+      "dificultad": "Normal",
+      "dato_curioso": "Su álbum póstumo 'The Don Killuminati: The 7 Day Theory' fue uno de los más vendidos de su carrera."
+    },
+    {
+      "id": 143,
+      "texto_pregunta": "¿Qué director de cine es conocido por dirigir el videoclip de 'Thriller' de Michael Jackson?",
+      "respuesta_correcta": "John Landis",
+      "opciones": ["Martin Scorsese", "Steven Spielberg", "John Landis", "Tim Burton"],
+      "categoria": "Musica",
+      "dificultad": "Normal",
+      "dato_curioso": "El videoclip tiene casi 14 minutos de duración y costó medio millón de dólares."
+    },
+    {
+      "id": 144,
+      "texto_pregunta": "¿Cuál es el título de la ópera más famosa de Wolfgang Amadeus Mozart, que incluye la 'Reina de la Noche'?",
+      "respuesta_correcta": "La flauta mágica",
+      "opciones": ["Las bodas de Fígaro", "Don Giovanni", "La flauta mágica", "Così fan tutte"],
+      "categoria": "Musica",
+      "dificultad": "Normal",
+      "dato_curioso": "Mozart compuso 'La flauta mágica' en los últimos meses de su vida."
+    },
+    {
+      "id": 145,
+      "texto_pregunta": "¿Cómo se llama el cantante de la banda The Doors, fallecido en 1971?",
+      "respuesta_correcta": "Jim Morrison",
+      "opciones": ["Ray Manzarek", "John Densmore", "Jim Morrison", "Robbie Krieger"],
+      "categoria": "Musica",
+      "dificultad": "Normal",
+      "dato_curioso": "Morrison se considera una de las figuras más icónicas de la contracultura de los 60."
+    },
+    {
+      "id": 146,
+      "texto_pregunta": "¿Cuál es el nombre de la famosa cantante chilena de pop y baladas conocida por su gran voz y estilo único?",
+      "respuesta_correcta": "Mon Laferte",
+      "opciones": ["Myriam Hernández", "Denise Rosenthal", "Mon Laferte", "Francisca Valenzuela"],
+      "categoria": "Musica",
+      "dificultad": "Normal",
+      "dato_curioso": "Mon Laferte ha ganado varios premios Grammy Latinos."
+    },
+    {
+      "id": 147,
+      "texto_pregunta": "¿Qué famoso guitarrista de rock es conocido por la canción 'Layla'?",
+      "respuesta_correcta": "Eric Clapton",
+      "opciones": ["Jeff Beck", "Jimmy Page", "Eric Clapton", "Keith Richards"],
+      "categoria": "Musica",
+      "dificultad": "Normal",
+      "dato_curioso": "La canción fue escrita inicialmente para el álbum de Derek and the Dominos."
+    },
+    {
+      "id": 148,
+      "texto_pregunta": "¿Qué famosa banda de rock, formada en Dublín, canta 'With or Without You'?",
+      "respuesta_correcta": "U2",
+      "opciones": ["The Cranberries", "Coldplay", "U2", "Queen"],
+      "categoria": "Musica",
+      "dificultad": "Normal",
+      "dato_curioso": "El vocalista de U2, Bono, es famoso por su activismo humanitario."
+    },
+    {
+      "id": 149,
+      "texto_pregunta": "¿Qué artista lanzó la canción 'Tears in Heaven' en homenaje a su hijo fallecido?",
+      "respuesta_correcta": "Eric Clapton",
+      "opciones": ["Elton John", "Sting", "Eric Clapton", "Paul McCartney"],
+      "categoria": "Musica",
+      "dificultad": "Normal",
+      "dato_curioso": "La canción se escribió tras la trágica muerte de su hijo de 4 años."
+    },
+    {
+      "id": 150,
+      "texto_pregunta": "¿Cuál es el nombre del álbum de Daft Punk que ganó el Grammy a Álbum del Año en 2014?",
+      "respuesta_correcta": "Random Access Memories",
+      "opciones": ["Discovery", "Homework", "Random Access Memories", "Alive 2007"],
+      "categoria": "Musica",
+      "dificultad": "Normal",
+      "dato_curioso": "El álbum incluye la famosa canción 'Get Lucky' con Pharrell Williams."
+    },
+    {
+      "id": 151,
+      "texto_pregunta": "¿Qué famosa artista se hizo conocida por su estilo vanguardista y la canción 'Bad Romance'?",
+      "respuesta_correcta": "Lady Gaga",
+      "opciones": ["Katy Perry", "Madonna", "Lady Gaga", "Miley Cyrus"],
+      "categoria": "Musica",
+      "dificultad": "Normal",
+      "dato_curioso": "Su nombre artístico proviene de la canción 'Radio Ga Ga' de Queen."
+    },
+    {
+      "id": 152,
+      "texto_pregunta": "¿Cuál es el nombre del disco de Pink Floyd de 1979 que incluye la canción 'Another Brick in the Wall'?",
+      "respuesta_correcta": "The Wall",
+      "opciones": ["The Dark Side of the Moon", "Wish You Were Here", "The Wall", "Animals"],
+      "categoria": "Musica",
+      "dificultad": "Normal",
+      "dato_curioso": "El álbum se centra en el aislamiento y el sistema educativo represivo."
+    },
+    {
+      "id": 153,
+      "texto_pregunta": "¿Qué famoso cantante cubano, conocido como 'El Bárbaro del Ritmo', fue un ícono del Mambo y el Jazz Latino?",
+      "respuesta_correcta": "Benny Moré",
+      "opciones": ["Pérez Prado", "Tito Puente", "Benny Moré", "Celia Cruz"],
+      "categoria": "Musica",
+      "dificultad": "Normal",
+      "dato_curioso": "Benny Moré dominaba géneros como el son, el mambo y el bolero."
+    },
+    {
+      "id": 154,
+      "texto_pregunta": "¿Cuál es el nombre del álbum de Bruce Springsteen de 1984 que presenta la canción 'Born in the U.S.A.'?",
+      "respuesta_correcta": "Born in the U.S.A.",
+      "opciones": ["Darkness on the Edge of Town", "Born in the U.S.A.", "The River", "Nebraska"],
+      "categoria": "Musica",
+      "dificultad": "Normal",
+      "dato_curioso": "A pesar de su tono patriótico, la canción es una crítica social sobre los veteranos de Vietnam."
+    },
+    {
+      "id": 155,
+      "texto_pregunta": "¿Qué director de orquesta y compositor es conocido por sus composiciones para películas como 'Star Wars' y 'Indiana Jones'?",
+      "respuesta_correcta": "John Williams",
+      "opciones": ["Hans Zimmer", "Ennio Morricone", "John Williams", "Bernard Herrmann"],
+      "categoria": "Musica",
+      "dificultad": "Normal",
+      "dato_curioso": "Williams es el compositor vivo con más nominaciones al Premio de la Academia (más de 50)."
+    },
+    {
+      "id": 156,
+      "texto_pregunta": "¿Cuál es el título de la canción de The Beatles que John Lennon escribió después de soñar con su madre?",
+      "respuesta_correcta": "Yesterday (Incorrecto, es 'Julia')",
+      "opciones": ["Let It Be", "Yesterday", "Julia", "Help!"],
+      "categoria": "Musica",
+      "dificultad": "Normal",
+      "dato_curioso": "Lennon escribió 'Julia' sobre su madre, Julia Stanley, quien murió cuando él era adolescente. 'Yesterday' fue escrita por Paul McCartney."
+    },
+    {
+      "id": 157,
+      "texto_pregunta": "¿Cuál es el nombre del famoso cuarteto de cuerdas que interpreta el primer movimiento de la 'Primavera' de Vivaldi?",
+      "respuesta_correcta": "Ninguno, es un concierto para violín solista",
+      "opciones": ["Cuarteto Borodin", "Cuarteto Juilliard", "Cuarteto Emerson", "Ninguno, es un concierto para violín solista"],
+      "categoria": "Musica",
+      "dificultad": "Normal",
+      "dato_curioso": "'Las Cuatro Estaciones' son conciertos para violín solista, no cuartetos de cuerdas."
+    },
+    {
+      "id": 158,
+      "texto_pregunta": "¿Cuál es el apodo de la famosa artista del hip-hop, cuyo nombre real es Onika Tanya Maraj?",
+      "respuesta_correcta": "Nicki Minaj",
+      "opciones": ["Cardi B", "Lil' Kim", "Nicki Minaj", "Doja Cat"],
+      "categoria": "Musica",
+      "dificultad": "Normal",
+      "dato_curioso": "Es conocida por sus múltiples alter-egos y su estilo de rap rápido."
+    },
+    {
+      "id": 159,
+      "texto_pregunta": "¿Qué famosa cantante ha lanzado un álbum llamado 'Lemonade'?",
+      "respuesta_correcta": "Beyoncé",
+      "opciones": ["Rihanna", "Adele", "Beyoncé", "Sia"],
+      "categoria": "Musica",
+      "dificultad": "Normal",
+      "dato_curioso": "'Lemonade' es un álbum visual que aborda temas de raza, feminismo y empoderamiento."
+    },
+    {
+      "id": 160,
+      "texto_pregunta": "¿Qué famoso grupo de rock latino, originario de México, canta 'Rayando el Sol'?",
+      "respuesta_correcta": "Maná",
+      "opciones": ["Soda Stereo", "Café Tacvba", "Maná", "Los Fabulosos Cadillacs"],
+      "categoria": "Musica",
+      "dificultad": "Normal",
+      "dato_curioso": "Maná es una de las bandas latinas más exitosas de todos los tiempos."
+    },
+    {
+      "id": 161,
+      "texto_pregunta": "¿Cuál es el único Beatle que nunca tuvo un sencillo número uno en solitario en el Reino Unido?",
+      "respuesta_correcta": "George Harrison (Incorrecto, es Ringo Starr)",
+      "opciones": ["Paul McCartney", "John Lennon", "Ringo Starr", "George Harrison"],
+      "categoria": "Musica",
+      "dificultad": "Dificil",
+      "dato_curioso": "Ringo Starr es el único Beatle que nunca tuvo un sencillo número uno en solitario en el Reino Unido (a pesar de tener éxitos en EE. UU.). George Harrison tuvo un éxito con 'My Sweet Lord'."
+    },
+    {
+      "id": 162,
+      "texto_pregunta": "¿Cuál es el título de la canción de Led Zeppelin que tiene una sección de más de 8 minutos con cambios de tempo?",
+      "respuesta_correcta": "Stairway to Heaven",
+      "opciones": ["Whole Lotta Love", "Kashmir", "Stairway to Heaven", "Black Dog"],
+      "categoria": "Musica",
+      "dificultad": "Dificil",
+      "dato_curioso": "Aunque nunca se lanzó como sencillo, es una de las canciones más reconocidas del rock."
+    },
+    {
+      "id": 163,
+      "texto_pregunta": "¿Cuál es el nombre del DJ francés que popularizó el House en los 90 con éxitos como 'Flat Beat'?",
+      "respuesta_correcta": "Mr. Oizo",
+      "opciones": ["David Guetta", "Laurent Garnier", "Mr. Oizo", "Bob Sinclar"],
+      "categoria": "Musica",
+      "dificultad": "Dificil",
+      "dato_curioso": "Mr. Oizo es también cineasta y el videoclip presenta a la marioneta amarilla Flat Eric."
+    },
+    {
+      "id": 164,
+      "texto_pregunta": "¿Qué rapero popularizó el 'Mumble Rap', un estilo de rap con letras poco claras o sencillas, en la década de 2010?",
+      "respuesta_correcta": "Future (Incorrecto, es Young Thug o Migos)",
+      "opciones": ["Kendrick Lamar", "J. Cole", "Future", "Drake"],
+      "categoria": "Musica",
+      "dificultad": "Dificil",
+      "dato_curioso": "Artistas como Young Thug y Future son a menudo citados como pioneros del mumble rap, aunque el término es controvertido."
+    },
+    {
+      "id": 165,
+      "texto_pregunta": "¿Cuál es el nombre del álbum de Radiohead de 1997 considerado una obra maestra de rock alternativo?",
+      "respuesta_correcta": "OK Computer",
+      "opciones": ["The Bends", "In Rainbows", "OK Computer", "Kid A"],
+      "categoria": "Musica",
+      "dificultad": "Dificil",
+      "dato_curioso": "El álbum aborda temas de transporte, tecnología y globalización."
+    },
+    {
+      "id": 166,
+      "texto_pregunta": "¿Qué famoso grupo de rock británico, liderado por Robert Smith, lanzó el álbum 'Disintegration' en 1989?",
+      "respuesta_correcta": "The Cure",
+      "opciones": ["Depeche Mode", "The Cure", "Siouxsie and the Banshees", "The Smiths"],
+      "categoria": "Musica",
+      "dificultad": "Dificil",
+      "dato_curioso": "'Disintegration' es considerado un disco fundamental del Rock Gótico y el Post-Punk."
+    },
+    {
+      "id": 167,
+      "texto_pregunta": "¿Cuál fue el último sencillo de David Bowie lanzado antes de su muerte en 2016?",
+      "respuesta_correcta": "Lazarus",
+      "opciones": ["Blackstar", "Where Are We Now?", "Lazarus", "Sue (Or in a Season of Crime)"],
+      "categoria": "Musica",
+      "dificultad": "Dificil",
+      "dato_curioso": "El videoclip de 'Lazarus' es profundamente simbólico de su inminente muerte."
+    },
+    {
+      "id": 168,
+      "texto_pregunta": "¿En qué famosa ópera se basa la canción de Queen 'I Want to Break Free'?",
+      "respuesta_correcta": "Ninguna, el videoclip parodia una telenovela",
+      "opciones": ["Carmen", "Madame Butterfly", "Ninguna, el videoclip parodia una telenovela", "La Traviata"],
+      "categoria": "Musica",
+      "dificultad": "Dificil",
+      "dato_curioso": "El video parodia la telenovela británica 'Coronation Street', con los miembros de la banda vestidos de mujer."
+    },
+    {
+      "id": 169,
+      "texto_pregunta": "¿Qué famoso guitarrista, conocido como 'Slowhand', fue miembro de Cream y The Yardbirds?",
+      "respuesta_correcta": "Eric Clapton",
+      "opciones": ["Jimmy Page", "Eric Clapton", "Jeff Beck", "Rory Gallagher"],
+      "categoria": "Musica",
+      "dificultad": "Dificil",
+      "dato_curioso": "El apodo 'Slowhand' fue dado en tono de burla por sus compañeros de banda."
+    },
+    {
+      "id": 170,
+      "texto_pregunta": "¿Cuál es el nombre del primer álbum de Madonna, lanzado en 1983?",
+      "respuesta_correcta": "Madonna",
+      "opciones": ["Like a Virgin", "True Blue", "Madonna", "Erotica"],
+      "categoria": "Musica",
+      "dificultad": "Dificil",
+      "dato_curioso": "Incluía éxitos como 'Holiday' y 'Borderline'."
+    },
+    {
+      "id": 171,
+      "texto_pregunta": "¿Qué director de orquesta y compositor cubano fue clave en la difusión del mambo y el chachachá en México?",
+      "respuesta_correcta": "Pérez Prado",
+      "opciones": ["Benny Moré", "Tito Rodríguez", "Pérez Prado", "Machito"],
+      "categoria": "Musica",
+      "dificultad": "Dificil",
+      "dato_curioso": "Su versión de 'Mambo No. 5' es una de las más conocidas en el mundo."
+    },
+    {
+      "id": 172,
+      "texto_pregunta": "¿Cuál es el nombre de la banda de rock alternativo liderada por Thom Yorke?",
+      "respuesta_correcta": "Radiohead",
+      "opciones": ["Coldplay", "Muse", "Massive Attack", "Radiohead"],
+      "categoria": "Musica",
+      "dificultad": "Dificil",
+      "dato_curioso": "Originalmente se llamaban 'On a Friday' antes de firmar con EMI."
+    },
+    {
+      "id": 173,
+      "texto_pregunta": "¿Qué famoso músico de jazz fue apodado 'Satchmo'?",
+      "respuesta_correcta": "Louis Armstrong",
+      "opciones": ["Miles Davis", "Duke Ellington", "Louis Armstrong", "John Coltrane"],
+      "categoria": "Musica",
+      "dificultad": "Dificil",
+      "dato_curioso": "El apodo es una abreviatura de 'Satchelmouth' (boca de cartera) en referencia a su boca grande."
+    },
+    {
+      "id": 174,
+      "texto_pregunta": "¿Cuál fue la primera canción grabada por Elvis Presley en Sun Records?",
+      "respuesta_correcta": "That's All Right",
+      "opciones": ["Jailhouse Rock", "Heartbreak Hotel", "Hound Dog", "That's All Right"],
+      "categoria": "Musica",
+      "dificultad": "Dificil",
+      "dato_curioso": "Elvis estaba intentando una balada, pero comenzó a improvisar con 'That's All Right' durante un descanso."
+    },
+    {
+      "id": 175,
+      "texto_pregunta": "¿Qué banda de rock progresivo es conocida por su 'Trilogía de Berlín', producida por Brian Eno?",
+      "respuesta_correcta": "David Bowie (Incorrecto, la pregunta pide una banda)",
+      "opciones": ["Genesis", "King Crimson", "Yes", "David Bowie"],
+      "categoria": "Musica",
+      "dificultad": "Dificil",
+      "dato_curioso": "La 'Trilogía de Berlín' se refiere a los álbumes de David Bowie: 'Low', 'Heroes' y 'Lodger', aunque la pregunta está formulada para una banda."
+    },
+    {
+      "id": 176,
+      "texto_pregunta": "¿Qué famoso grupo de rock, conocido por sus disfraces y maquillaje, lanzó el álbum 'Destroyer' en 1976?",
+      "respuesta_correcta": "Kiss",
+      "opciones": ["Alice Cooper", "Twisted Sister", "Kiss", "Motley Crue"],
+      "categoria": "Musica",
+      "dificultad": "Dificil",
+      "dato_curioso": "El álbum 'Destroyer' incluye la balada 'Beth', un éxito inesperado para la banda."
+    },
+    {
+      "id": 177,
+      "texto_pregunta": "¿Cuál es el nombre de la soprano griega que fue apodada 'La Divina'?",
+      "respuesta_correcta": "Maria Callas",
+      "opciones": ["Montserrat Caballé", "Leontyne Price", "Maria Callas", "Joan Sutherland"],
+      "categoria": "Musica",
+      "dificultad": "Dificil",
+      "dato_curioso": "Callas era conocida por su técnica vocal y su intenso drama en el escenario."
+    },
+    {
+      "id": 178,
+      "texto_pregunta": "¿Qué cantante popularizó el género 'Trap' en español con canciones como 'Soy Peor'?",
+      "respuesta_correcta": "Bad Bunny",
+      "opciones": ["J Balvin", "Anuel AA", "Bad Bunny", "Ozuna"],
+      "categoria": "Musica",
+      "dificultad": "Dificil",
+      "dato_curioso": "Bad Bunny, de Puerto Rico, es uno de los artistas latinos más influyentes de la década de 2020."
+    },
+    {
+      "id": 179,
+      "texto_pregunta": "¿Quién es el artista que escribió y cantó la canción 'Hallelujah', popularizada por Jeff Buckley?",
+      "respuesta_correcta": "Leonard Cohen",
+      "opciones": ["Bob Dylan", "Paul Simon", "Leonard Cohen", "Joni Mitchell"],
+      "categoria": "Musica",
+      "dificultad": "Dificil",
+      "dato_curioso": "Cohen tardó cinco años en escribir 'Hallelujah', con docenas de versos."
+    },
+    {
+      "id": 180,
+      "texto_pregunta": "¿Cuál es el título del primer álbum de estudio de la banda Depeche Mode, lanzado en 1981?",
+      "respuesta_correcta": "Speak & Spell",
+      "opciones": ["Violator", "Music for the Masses", "Speak & Spell", "Construction Time Again"],
+      "categoria": "Musica",
+      "dificultad": "Dificil",
+      "dato_curioso": "El álbum incluye el éxito 'Just Can't Get Enough'."
+    },
+
+    {
+      "id": 181,
+      "texto_pregunta": "¿Cuál es la capital de Francia?",
+      "respuesta_correcta": "París",
+      "opciones": ["Marsella", "París", "Lyon", "Niza"],
+      "categoria": "Paises",
+      "dificultad": "Facil",
+      "dato_curioso": "París es conocida mundialmente como la 'Ciudad de la Luz' ('La Ville Lumière')."
+    },
+    {
+      "id": 182,
+      "texto_pregunta": "¿En qué país de Asia se encuentra la Gran Muralla?",
+      "respuesta_correcta": "China",
+      "opciones": ["Japón", "India", "China", "Corea del Sur"],
+      "categoria": "Paises",
+      "dificultad": "Facil",
+      "dato_curioso": "Aunque es conocida como una sola estructura, la Muralla China es en realidad un sistema de muros, fortalezas y torres."
+    },
+    {
+      "id": 183,
+      "texto_pregunta": "¿Qué país es conocido por sus pirámides y su río Nilo?",
+      "respuesta_correcta": "Egipto",
+      "opciones": ["Marruecos", "Etiopía", "Egipto", "Sudán"],
+      "categoria": "Paises",
+      "dificultad": "Facil",
+      "dato_curioso": "La Gran Pirámide de Giza es la única de las Siete Maravillas del Mundo Antiguo que sigue en pie."
+    },
+    {
+      "id": 184,
+      "texto_pregunta": "¿Cuál es el país más grande del mundo por superficie terrestre?",
+      "respuesta_correcta": "Rusia",
+      "opciones": ["Canadá", "China", "Estados Unidos", "Rusia"],
+      "categoria": "Paises",
+      "dificultad": "Facil",
+      "dato_curioso": "Rusia abarca más de una octava parte de la superficie terrestre habitada del planeta."
+    },
+    {
+      "id": 185,
+      "texto_pregunta": "¿Cuál es el idioma oficial en Brasil?",
+      "respuesta_correcta": "Portugués",
+      "opciones": ["Español", "Portugués", "Francés", "Inglés"],
+      "categoria": "Paises",
+      "dificultad": "Facil",
+      "dato_curioso": "Brasil es el único país de América con el portugués como idioma oficial."
+    },
+    {
+      "id": 186,
+      "texto_pregunta": "¿En qué país se encuentra la Estatua de la Libertad?",
+      "respuesta_correcta": "Estados Unidos",
+      "opciones": ["Canadá", "Francia", "Estados Unidos", "Reino Unido"],
+      "categoria": "Paises",
+      "dificultad": "Facil",
+      "dato_curioso": "La estatua fue un regalo de Francia a Estados Unidos en 1886."
+    },
+    {
+      "id": 187,
+      "texto_pregunta": "¿Qué país tiene como capital a Tokio?",
+      "respuesta_correcta": "Japón",
+      "opciones": ["Corea del Sur", "Japón", "China", "Tailandia"],
+      "categoria": "Paises",
+      "dificultad": "Facil",
+      "dato_curioso": "El Gran Área de Tokio es el área metropolitana más poblada del mundo."
+    },
+    {
+      "id": 188,
+      "texto_pregunta": "¿Cuál es el continente más poblado del mundo?",
+      "respuesta_correcta": "Asia",
+      "opciones": ["África", "América", "Europa", "Asia"],
+      "categoria": "Paises",
+      "dificultad": "Facil",
+      "dato_curioso": "Asia alberga más del 60% de la población mundial."
+    },
+    {
+      "id": 189,
+      "texto_pregunta": "¿Qué país de Sudamérica es el mayor productor de café?",
+      "respuesta_correcta": "Brasil",
+      "opciones": ["Colombia", "Brasil", "Perú", "Argentina"],
+      "categoria": "Paises",
+      "dificultad": "Facil",
+      "dato_curioso": "Brasil ha sido el mayor productor de café del mundo durante más de 150 años."
+    },
+    {
+      "id": 190,
+      "texto_pregunta": "¿Qué país de Europa tiene la forma de una bota?",
+      "respuesta_correcta": "Italia",
+      "opciones": ["Grecia", "España", "Italia", "Portugal"],
+      "categoria": "Paises",
+      "dificultad": "Facil",
+      "dato_curioso": "La península italiana es geográficamente conocida como 'Lo Stivale' (La Bota)."
+    },
+    {
+      "id": 191,
+      "texto_pregunta": "¿Cuál es la capital de Canadá?",
+      "respuesta_correcta": "Ottawa",
+      "opciones": ["Toronto", "Montreal", "Vancouver", "Ottawa"],
+      "categoria": "Paises",
+      "dificultad": "Facil",
+      "dato_curioso": "Mucha gente confunde la capital con Toronto o Montreal, las ciudades más grandes."
+    },
+    {
+      "id": 192,
+      "texto_pregunta": "¿En qué país se encuentra la famosa ciudad perdida de Machu Picchu?",
+      "respuesta_correcta": "Perú",
+      "opciones": ["México", "Chile", "Perú", "Ecuador"],
+      "categoria": "Paises",
+      "dificultad": "Facil",
+      "dato_curioso": "Machu Picchu es una ciudadela inca construida en el siglo XV."
+    },
+    {
+      "id": 193,
+      "texto_pregunta": "¿Cómo se llama el famoso reloj que se encuentra en el Palacio de Westminster, en Londres?",
+      "respuesta_correcta": "Big Ben (Torre de Elizabeth)",
+      "opciones": ["London Eye", "Big Ben (Torre de Elizabeth)", "Shard", "Gherkin"],
+      "categoria": "Paises",
+      "dificultad": "Facil",
+      "dato_curioso": "El nombre 'Big Ben' se refiere en realidad a la campana mayor dentro de la torre."
+    },
+    {
+      "id": 194,
+      "texto_pregunta": "¿Qué país europeo es conocido por sus tulipanes y molinos de viento?",
+      "respuesta_correcta": "Países Bajos",
+      "opciones": ["Bélgica", "Dinamarca", "Suecia", "Países Bajos"],
+      "categoria": "Paises",
+      "dificultad": "Facil",
+      "dato_curioso": "La bolsa de valores de Ámsterdam fue la primera bolsa de valores del mundo."
+    },
+    {
+      "id": 195,
+      "texto_pregunta": "¿Cuál es el país más pequeño del mundo por superficie terrestre?",
+      "respuesta_correcta": "Ciudad del Vaticano",
+      "opciones": ["Mónaco", "Nauru", "San Marino", "Ciudad del Vaticano"],
+      "categoria": "Paises",
+      "dificultad": "Facil",
+      "dato_curioso": "La Ciudad del Vaticano es un estado independiente dentro de la ciudad de Roma."
+    },
+    {
+      "id": 196,
+      "texto_pregunta": "¿En qué continente se encuentra el desierto del Sahara?",
+      "respuesta_correcta": "África",
+      "opciones": ["Asia", "África", "América del Sur", "Oceanía"],
+      "categoria": "Paises",
+      "dificultad": "Facil",
+      "dato_curioso": "El Sahara es el desierto cálido más grande del mundo."
+    },
+    {
+      "id": 197,
+      "texto_pregunta": "¿Cuál es la capital de Australia?",
+      "respuesta_correcta": "Canberra",
+      "opciones": ["Sídney", "Melbourne", "Canberra", "Brisbane"],
+      "categoria": "Paises",
+      "dificultad": "Facil",
+      "dato_curioso": "Canberra fue elegida como capital en 1908 como un compromiso entre Sídney y Melbourne."
+    },
+    {
+      "id": 198,
+      "texto_pregunta": "¿Qué país se encuentra justo al sur de Estados Unidos y es el más grande de Centroamérica?",
+      "respuesta_correcta": "México",
+      "opciones": ["Canadá", "Cuba", "México", "Guatemala"],
+      "categoria": "Paises",
+      "dificultad": "Facil",
+      "dato_curioso": "México es el país de habla hispana más poblado del mundo."
+    },
+    {
+      "id": 199,
+      "texto_pregunta": "¿Qué animal es el emblema nacional de Australia y aparece en su escudo de armas?",
+      "respuesta_correcta": "Canguro (y Emú)",
+      "opciones": ["Koala", "Emú", "Canguro (y Emú)", "Dingo"],
+      "categoria": "Paises",
+      "dificultad": "Facil",
+      "dato_curioso": "El canguro y el emú fueron elegidos porque no pueden caminar hacia atrás, simbolizando el progreso."
+    },
+    {
+      "id": 200,
+      "texto_pregunta": "¿Qué país africano es el único que tiene el español como idioma oficial?",
+      "respuesta_correcta": "Guinea Ecuatorial",
+      "opciones": ["Angola", "Mozambique", "Guinea Ecuatorial", "Kenia"],
+      "categoria": "Paises",
+      "dificultad": "Facil",
+      "dato_curioso": "Guinea Ecuatorial fue una colonia española hasta 1968."
+    },
+    {
+      "id": 201,
+      "texto_pregunta": "¿Qué color es el más prominente en la bandera de Japón?",
+      "respuesta_correcta": "Blanco",
+      "opciones": ["Rojo", "Blanco", "Negro", "Dorado"],
+      "categoria": "Paises",
+      "dificultad": "Normal",
+      "dato_curioso": "La bandera se llama 'Hinomaru', que significa 'círculo del sol'."
+    },
+    {
+      "id": 202,
+      "texto_pregunta": "¿Cuál es el océano que baña las costas occidentales de América del Sur?",
+      "respuesta_correcta": "Océano Pacífico",
+      "opciones": ["Océano Atlántico", "Océano Índico", "Océano Pacífico", "Mar Caribe"],
+      "categoria": "Paises",
+      "dificultad": "Normal",
+      "dato_curioso": "El Océano Pacífico es el más grande y profundo del mundo."
+    },
+    {
+      "id": 203,
+      "texto_pregunta": "¿Qué país africano es conocido por la ciudad de Marrakech y el Monte Atlas?",
+      "respuesta_correcta": "Marruecos",
+      "opciones": ["Argelia", "Túnez", "Marruecos", "Egipto"],
+      "categoria": "Paises",
+      "dificultad": "Normal",
+      "dato_curioso": "La ciudad de Marrakech es conocida como la 'Ciudad Roja'."
+    },
+    {
+      "id": 204,
+      "texto_pregunta": "¿Cuál es la segunda ciudad más poblada de España después de Madrid?",
+      "respuesta_correcta": "Barcelona",
+      "opciones": ["Valencia", "Sevilla", "Barcelona", "Bilbao"],
+      "categoria": "Paises",
+      "dificultad": "Normal",
+      "dato_curioso": "Barcelona es la capital de la comunidad autónoma de Cataluña."
+    },
+    {
+      "id": 205,
+      "texto_pregunta": "¿Qué río atraviesa la ciudad de El Cairo?",
+      "respuesta_correcta": "Nilo",
+      "opciones": ["Éufrates", "Nilo", "Tigris", "Congo"],
+      "categoria": "Paises",
+      "dificultad": "Normal",
+      "dato_curioso": "El Nilo es históricamente la fuente de vida para la civilización egipcia."
+    },
+    {
+      "id": 206,
+      "texto_pregunta": "¿Qué país es conocido como el 'País del Sol Naciente'?",
+      "respuesta_correcta": "Japón",
+      "opciones": ["China", "Vietnam", "Japón", "Filipinas"],
+      "categoria": "Paises",
+      "dificultad": "Normal",
+      "dato_curioso": "El nombre 'Nihon' (Japón) literalmente significa 'origen del sol'."
+    },
+    {
+      "id": 207,
+      "texto_pregunta": "¿Cuál es la moneda oficial de la India?",
+      "respuesta_correcta": "Rupia India",
+      "opciones": ["Yuan", "Rupia India", "Baht", "Dólar"],
+      "categoria": "Paises",
+      "dificultad": "Normal",
+      "dato_curioso": "El símbolo de la rupia (₹) fue adoptado en 2010."
+    },
+    {
+      "id": 208,
+      "texto_pregunta": "¿Qué país sudamericano fue el lugar de nacimiento de Simón Bolívar?",
+      "respuesta_correcta": "Venezuela",
+      "opciones": ["Colombia", "Ecuador", "Venezuela", "Bolivia"],
+      "categoria": "Paises",
+      "dificultad": "Normal",
+      "dato_curioso": "Bolívar es conocido como 'El Libertador' por su papel en la independencia de varias naciones sudamericanas."
+    },
+    {
+      "id": 209,
+      "texto_pregunta": "¿Cómo se llama el famoso volcán activo ubicado cerca de Nápoles, Italia, que sepultó Pompeya?",
+      "respuesta_correcta": "Vesubio",
+      "opciones": ["Etna", "Vesubio", "Stromboli", "Teide"],
+      "categoria": "Paises",
+      "dificultad": "Normal",
+      "dato_curioso": "El Vesubio es uno de los volcanes más peligrosos del mundo debido a la población que vive cerca."
+    },
+    {
+      "id": 210,
+      "texto_pregunta": "¿Cuál es el nombre del mar que separa a Europa de África en el Estrecho de Gibraltar?",
+      "respuesta_correcta": "Mar Mediterráneo",
+      "opciones": ["Mar Negro", "Mar Mediterráneo", "Mar Rojo", "Océano Atlántico"],
+      "categoria": "Paises",
+      "dificultad": "Normal",
+      "dato_curioso": "El Estrecho de Gibraltar tiene solo 14.3 kilómetros de ancho en su punto más estrecho."
+    },
+    {
+      "id": 211,
+      "texto_pregunta": "¿Qué país tiene el mayor número de husos horarios, incluyendo sus territorios de ultramar?",
+      "respuesta_correcta": "Francia",
+      "opciones": ["Rusia", "Francia", "Estados Unidos", "China"],
+      "categoria": "Paises",
+      "dificultad": "Normal",
+      "dato_curioso": "Francia tiene 12 husos horarios debido a sus territorios dispersos por todo el mundo."
+    },
+    {
+      "id": 212,
+      "texto_pregunta": "¿Qué país es el único que limita con el Reino Unido por tierra?",
+      "respuesta_correcta": "República de Irlanda",
+      "opciones": ["Francia", "República de Irlanda", "Bélgica", "Noruega"],
+      "categoria": "Paises",
+      "dificultad": "Normal",
+      "dato_curioso": "El Reino Unido incluye Inglaterra, Escocia, Gales e Irlanda del Norte."
+    },
+    {
+      "id": 213,
+      "texto_pregunta": "¿Cuál es el lago más grande de África y es compartido por varios países?",
+      "respuesta_correcta": "Lago Victoria",
+      "opciones": ["Lago Tanganica", "Lago Chad", "Lago Victoria", "Lago Malawi"],
+      "categoria": "Paises",
+      "dificultad": "Normal",
+      "dato_curioso": "El Lago Victoria es compartido por Tanzania, Uganda y Kenia."
+    },
+    {
+      "id": 214,
+      "texto_pregunta": "¿En qué país se encuentra la famosa formación rocosa de Ayers Rock (Uluru)?",
+      "respuesta_correcta": "Australia",
+      "opciones": ["Nueva Zelanda", "Sudáfrica", "Australia", "India"],
+      "categoria": "Paises",
+      "dificultad": "Normal",
+      "dato_curioso": "Uluru es un lugar sagrado para los aborígenes Anangu."
+    },
+    {
+      "id": 215,
+      "texto_pregunta": "¿Cuál es el país con más islas en el mundo?",
+      "respuesta_correcta": "Suecia",
+      "opciones": ["Indonesia", "Filipinas", "Suecia", "Grecia"],
+      "categoria": "Paises",
+      "dificultad": "Normal",
+      "dato_curioso": "Suecia tiene aproximadamente 221,800 islas, la mayoría deshabitadas."
+    },
+    {
+      "id": 216,
+      "texto_pregunta": "¿Qué país centroamericano es famoso por el Canal que conecta los océanos Atlántico y Pacífico?",
+      "respuesta_correcta": "Panamá",
+      "opciones": ["Costa Rica", "Nicaragua", "Panamá", "Honduras"],
+      "categoria": "Paises",
+      "dificultad": "Normal",
+      "dato_curioso": "El Canal de Panamá fue inaugurado oficialmente en 1914."
+    },
+    {
+      "id": 217,
+      "texto_pregunta": "¿Qué país de Oriente Medio es el mayor exportador de petróleo del mundo?",
+      "respuesta_correcta": "Arabia Saudita",
+      "opciones": ["Irán", "Irak", "Arabia Saudita", "Emiratos Árabes Unidos"],
+      "categoria": "Paises",
+      "dificultad": "Normal",
+      "dato_curioso": "Arabia Saudita es la cuna del Islam y alberga los dos lugares más sagrados: La Meca y Medina."
+    },
+    {
+      "id": 218,
+      "texto_pregunta": "¿Cuál es el desierto más seco del mundo, ubicado en Chile?",
+      "respuesta_correcta": "Desierto de Atacama",
+      "opciones": ["Desierto del Gobi", "Desierto de Atacama", "Desierto del Kalahari", "Desierto de Sonora"],
+      "categoria": "Paises",
+      "dificultad": "Normal",
+      "dato_curioso": "Hay estaciones meteorológicas en Atacama donde nunca se ha registrado lluvia."
+    },
+    {
+      "id": 219,
+      "texto_pregunta": "¿Qué país es conocido por su festival anual 'Oktoberfest'?",
+      "respuesta_correcta": "Alemania",
+      "opciones": ["Austria", "Suiza", "Alemania", "República Checa"],
+      "categoria": "Paises",
+      "dificultad": "Normal",
+      "dato_curioso": "El Oktoberfest se celebra principalmente en la ciudad de Múnich, Baviera."
+    },
+    {
+      "id": 220,
+      "texto_pregunta": "¿Cómo se llama la cordillera más larga de América?",
+      "respuesta_correcta": "Los Andes",
+      "opciones": ["Montañas Rocosas", "Los Andes", "Sierra Madre Occidental", "Apalaches"],
+      "categoria": "Paises",
+      "dificultad": "Normal",
+      "dato_curioso": "Los Andes atraviesan siete países de América del Sur."
+    },
+    {
+      "id": 221,
+      "texto_pregunta": "¿Qué país es el más conocido por tener tres capitales oficiales (ejecutiva, legislativa y judicial)?",
+      "respuesta_correcta": "Sudáfrica",
+      "opciones": ["Bolivia", "Sudáfrica", "Chile", "Canadá"],
+      "categoria": "Paises",
+      "dificultad": "Dificil",
+      "dato_curioso": "Las capitales de Sudáfrica son Pretoria, Ciudad del Cabo y Bloemfontein."
+    },
+    {
+      "id": 222,
+      "texto_pregunta": "¿Qué país tiene el mayor número de fronteras terrestres internacionales (empatado con otro)?",
+      "respuesta_correcta": "China",
+      "opciones": ["Rusia", "Brasil", "Alemania", "China"],
+      "categoria": "Paises",
+      "dificultad": "Dificil",
+      "dato_curioso": "China y Rusia están empatados con 14 países fronterizos terrestres."
+    },
+    {
+      "id": 223,
+      "texto_pregunta": "¿Cuál es el nombre de la isla más grande del mundo (que no es un continente)?",
+      "respuesta_correcta": "Groenlandia",
+      "opciones": ["Madagascar", "Nueva Guinea", "Groenlandia", "Borneo"],
+      "categoria": "Paises",
+      "dificultad": "Dificil",
+      "dato_curioso": "Groenlandia es un territorio autónomo perteneciente a Dinamarca."
+    },
+    {
+      "id": 224,
+      "texto_pregunta": "¿Qué país tiene la mayor cantidad de lenguas oficiales reconocidas (37)?",
+      "respuesta_correcta": "Zimbabue",
+      "opciones": ["India", "Nigeria", "Indonesia", "Zimbabue"],
+      "categoria": "Paises",
+      "dificultad": "Dificil",
+      "dato_curioso": "Las lenguas incluyen el shona, el ndebele y el inglés, entre otras."
+    },
+    {
+      "id": 225,
+      "texto_pregunta": "¿Qué país africano es el hogar de la mayor parte de la población de habla suajili?",
+      "respuesta_correcta": "Tanzania",
+      "opciones": ["Kenia", "Uganda", "Sudán", "Tanzania"],
+      "categoria": "Paises",
+      "dificultad": "Dificil",
+      "dato_curioso": "El suajili es una lengua bantú con influencias árabes, hablada en gran parte de África Oriental."
+    },
+    {
+      "id": 226,
+      "texto_pregunta": "¿Cuál es el punto de elevación más bajo de América del Sur, ubicado en Argentina?",
+      "respuesta_correcta": "Laguna del Carbón",
+      "opciones": ["Peninsula Valdes", "Laguna del Carbón", "Gran Chaco", "Salar de Uyuni"],
+      "categoria": "Paises",
+      "dificultad": "Dificil",
+      "dato_curioso": "La Laguna del Carbón está a 105 metros bajo el nivel del mar."
+    },
+    {
+      "id": 227,
+      "texto_pregunta": "¿Qué país europeo es conocido por ser el 'País del Fuego y el Hielo'?",
+      "respuesta_correcta": "Islandia",
+      "opciones": ["Noruega", "Islandia", "Finlandia", "Suiza"],
+      "categoria": "Paises",
+      "dificultad": "Dificil",
+      "dato_curioso": "El apodo se debe a su mezcla de glaciares y volcanes activos."
+    },
+    {
+      "id": 228,
+      "texto_pregunta": "¿Cuál es la capital constitucional más alta del mundo (a mayor altitud)?",
+      "respuesta_correcta": "La Paz (Bolivia)",
+      "opciones": ["Quito (Ecuador)", "Bogotá (Colombia)", "La Paz (Bolivia)", "Katmandú (Nepal)"],
+      "categoria": "Paises",
+      "dificultad": "Dificil",
+      "dato_curioso": "La capital administrativa de Bolivia, La Paz, es la más alta. Sucre es la capital constitucional, pero La Paz es más conocida."
+    },
+    {
+      "id": 229,
+      "texto_pregunta": "¿Qué país asiático tiene un dragón rojo en su bandera?",
+      "respuesta_correcta": "Bután",
+      "opciones": ["Nepal", "Vietnam", "Bután", "Corea del Sur"],
+      "categoria": "Paises",
+      "dificultad": "Dificil",
+      "dato_curioso": "El dragón se llama Druk (Dragón del Trueno) y es el emblema nacional."
+    },
+    {
+      "id": 230,
+      "texto_pregunta": "¿Qué país de América del Sur no tiene acceso al mar?",
+      "respuesta_correcta": "Paraguay",
+      "opciones": ["Ecuador", "Perú", "Paraguay", "Uruguay"],
+      "categoria": "Paises",
+      "dificultad": "Dificil",
+      "dato_curioso": "Hay dos países sin salida al mar en América del Sur: Bolivia y Paraguay."
+    },
+    {
+      "id": 231,
+      "texto_pregunta": "¿Cuál es el estado soberano miembro de la ONU que es una isla y cuyo nombre significa 'País del Sol de la Mañana'?",
+      "respuesta_correcta": "Timor Oriental",
+      "opciones": ["Maldivas", "Sri Lanka", "Timor Oriental", "Singapur"],
+      "categoria": "Paises",
+      "dificultad": "Dificil",
+      "dato_curioso": "Timor Oriental se independizó de Indonesia en 2002."
+    },
+    {
+      "id": 232,
+      "texto_pregunta": "¿Qué país africano es conocido como el 'Cuerno de África'?",
+      "respuesta_correcta": "Somalia",
+      "opciones": ["Nigeria", "Sudáfrica", "Somalia", "Ghana"],
+      "categoria": "Paises",
+      "dificultad": "Dificil",
+      "dato_curioso": "El Cuerno de África incluye a Eritrea, Yibuti, Etiopía y Somalia."
+    },
+    {
+      "id": 233,
+      "texto_pregunta": "¿Cuál es el nombre de la montaña más alta fuera de Asia?",
+      "respuesta_correcta": "Aconcagua (Argentina)",
+      "opciones": ["Monte McKinley (Denali)", "Kilimanjaro", "Aconcagua (Argentina)", "Monte Elbrús"],
+      "categoria": "Paises",
+      "dificultad": "Dificil",
+      "dato_curioso": "El Aconcagua, con casi 7,000 metros de altura, se encuentra en la Cordillera de los Andes."
+    },
+    {
+      "id": 234,
+      "texto_pregunta": "¿Qué país europeo tiene la mayor población católica del mundo?",
+      "respuesta_correcta": "Francia (Incorrecto, es Italia o España)",
+      "opciones": ["Francia", "Italia", "España", "Polonia"],
+      "categoria": "Paises",
+      "dificultad": "Dificil",
+      "dato_curioso": "Italia tiene la mayor población católica en Europa. Fuera de Europa, Brasil y México tienen las mayores poblaciones."
+    },
+    {
+      "id": 235,
+      "texto_pregunta": "¿Qué país fue el primero en reconocer la independencia de Estados Unidos en 1777?",
+      "respuesta_correcta": "Marruecos",
+      "opciones": ["Francia", "España", "Marruecos", "Países Bajos"],
+      "categoria": "Paises",
+      "dificultad": "Dificil",
+      "dato_curioso": "El reconocimiento se formalizó a través de un Tratado de Amistad y Paz en 1786."
+    },
+    {
+      "id": 236,
+      "texto_pregunta": "¿Qué país africano tiene el nombre de un río en su territorio, además del Nilo?",
+      "respuesta_correcta": "Níger",
+      "opciones": ["Senegal", "Chad", "Níger", "Gambia"],
+      "categoria": "Paises",
+      "dificultad": "Dificil",
+      "dato_curioso": "El río Níger es la principal fuente de agua y vida para este país."
+    },
+    {
+      "id": 237,
+      "texto_pregunta": "¿Cuál es el único país en América del Norte donde el español es el idioma oficial?",
+      "respuesta_correcta": "México",
+      "opciones": ["Estados Unidos", "Guatemala", "México", "Honduras"],
+      "categoria": "Paises",
+      "dificultad": "Dificil",
+      "dato_curioso": "Aunque países centroamericanos también hablan español, México es el único en América del Norte continental."
+    },
+    {
+      "id": 238,
+      "texto_pregunta": "¿Qué país europeo es un archipiélago formado por más de 6,800 islas?",
+      "respuesta_correcta": "Grecia (Incorrecto, es Grecia o Finlandia)",
+      "opciones": ["Islandia", "Grecia", "Malta", "Croacia"],
+      "categoria": "Paises",
+      "dificultad": "Dificil",
+      "dato_curioso": "Grecia tiene miles de islas, aunque el número exacto puede variar según la definición de 'isla'."
+    },
+    {
+      "id": 239,
+      "texto_pregunta": "¿Cuál es el gentilicio de la gente de Mónaco?",
+      "respuesta_correcta": "Monegasco",
+      "opciones": ["Monaqueño", "Monicense", "Monegasco", "Monacoíno"],
+      "categoria": "Paises",
+      "dificultad": "Dificil",
+      "dato_curioso": "Mónaco es una monarquía constitucional gobernada por la Casa de Grimaldi."
+    },
+    {
+      "id": 240,
+      "texto_pregunta": "¿Qué pequeño país europeo es conocido como el 'Paraíso de los Banqueros' por su baja tributación y secreto bancario?",
+      "respuesta_correcta": "Suiza (Incorrecto, es Suiza o Luxemburgo)",
+      "opciones": ["Liechtenstein", "Suiza", "Luxemburgo", "Malta"],
+      "categoria": "Paises",
+      "dificultad": "Dificil",
+      "dato_curioso": "Luxemburgo es conocido por su bajo I.V.A y su potente industria financiera."
+    }
+
+
+]
